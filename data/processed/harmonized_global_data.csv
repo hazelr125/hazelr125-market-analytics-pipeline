@@ -1,0 +1,1001 @@
+Date,Division,Hub,Global_Brand,Category,Global_SKU_Name,Volume_Units,Revenue_USD,Market_Share_Pct,Data_Source
+2026-01-01,APAC,ASEAN,Competitor,Oral Care,Sensodyne Whitening Plus 100g,24793,206089.975,54.65155609253461,Nielsen
+2026-01-01,APAC,ASEAN,Palmolive,Personal Care,Palmolive Naturals Shampoo 350ml,25200,171008.1165,45.34844390746539,Nielsen
+2026-01-01,APAC,Greater China,Competitor,Oral Care,Crest Gum Detoxify 100g,30962,275982.668,100.0,Nielsen
+2026-01-01,APAC,India,Competitor,Oral Care,Sensodyne Daily Sensitivity 110g,19866,194885.9315,100.0,Nielsen
+2026-01-01,LATAM,Andean,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,50364,153619.692,100.0,Kantar
+2026-01-01,LATAM,Brazil,Competitor,Oral Care,Crest Gum Detoxify 100g,15621,135151.318,100.0,Kantar
+2026-01-01,LATAM,Mexico,Competitor,Oral Care,Crest Pro-Health Advanced 110g,31797,297773.17000000004,61.60623243117656,Kantar
+2026-01-01,LATAM,Mexico,Protex,Personal Care,Protex Fresh Liquid Hand Wash 300ml,23963,185575.93000000002,38.39376756882344,Kantar
+2026-01-01,LATAM,Southern Cone,Palmolive,Personal Care,Palmolive Aroma Therapy Shower Gel 400ml,48341,139757.272,53.872961807610984,Kantar
+2026-01-01,LATAM,Southern Cone,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,31457,119662.792,46.127038192389,Kantar
+2026-01-02,APAC,ANZ,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,37316,167447.644,69.28543432493854,Nielsen
+2026-01-02,APAC,ANZ,Colgate,Oral Care,Colgate Optic White 100g,28776,74230.3445,30.71456567506147,Nielsen
+2026-01-02,APAC,ASEAN,Ajax,Home Care,Ajax Fete des Fleurs Floor Cleaner 1L,14359,150133.412,100.0,Nielsen
+2026-01-02,APAC,Greater China,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,16302,47389.251,17.336082603660298,Nielsen
+2026-01-02,APAC,Greater China,Fabuloso,Home Care,Fabuloso Apple Scented Degreaser 1L,26574,225966.9165,82.6639173963397,Nielsen
+2026-01-02,LATAM,Andean,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,49540,528630.8420000001,100.0,Kantar
+2026-01-02,LATAM,Brazil,Competitor,Oral Care,Crest Pro-Health Advanced 110g,41635,389493.742,100.0,Kantar
+2026-01-02,LATAM,Caricam,Colgate,Oral Care,Colgate Sensitive Pro-Relief 110g,25277,126790.76000000001,52.72587786209893,Kantar
+2026-01-02,LATAM,Caricam,Competitor,Oral Care,Sensodyne Repair and Protect 100g,18007,113680.83600000001,47.27412213790106,Kantar
+2026-01-02,LATAM,Mexico,Competitor,Oral Care,Oral-B Glide Floss 50m,38820,184522.372,47.18744356733551,Kantar
+2026-01-02,LATAM,Mexico,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,42853,206518.88400000002,52.81255643266448,Kantar
+2026-01-02,LATAM,Southern Cone,Fabuloso,Home Care,Fabuloso Lavender Multipurpose Cleaner 1.5L,30903,194524.032,60.02273633379247,Kantar
+2026-01-02,LATAM,Southern Cone,Fabuloso,Home Care,Fabuloso Ocean Paradise Floor Cleaner 1L,34508,129559.88,39.977263666207534,Kantar
+2026-01-03,APAC,ANZ,Colgate,Oral Care,Colgate Charcoal Deep Clean 120g,34441,118955.7655,100.0,Nielsen
+2026-01-03,APAC,ASEAN,Competitor,Oral Care,Crest Pro-Health Advanced 110g,18729,143606.06,100.0,Nielsen
+2026-01-03,APAC,Greater China,Competitor,Oral Care,Sensodyne Daily Sensitivity 110g,26570,298533.7745,100.0,Nielsen
+2026-01-03,LATAM,Caricam,Competitor,Oral Care,Sensodyne Repair and Protect 100g,36181,207140.31200000003,18.24192776273712,Kantar
+2026-01-03,LATAM,Caricam,Protex,Personal Care,Protex Fresh Liquid Hand Wash 300ml,26733,234642.298,20.663905585884397,Kantar
+2026-01-03,LATAM,Caricam,Competitor,Oral Care,Crest Gum Detoxify 100g,48299,514067.734,45.271663338915694,Kantar
+2026-01-03,LATAM,Caricam,Competitor,Oral Care,Oral-B CrossAction Toothbrush 2pk,30716,179667.32,15.82250331246278,Kantar
+2026-01-03,LATAM,Southern Cone,Competitor,Oral Care,Crest 3D White Deluxe 125g,25336,262798.694,37.974678104480766,Kantar
+2026-01-03,LATAM,Southern Cone,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,39102,429237.966,62.025321895519234,Kantar
+2026-01-04,APAC,ANZ,Competitor,Oral Care,Oral-B CrossAction Toothbrush 2pk,25639,120913.806,100.0,Nielsen
+2026-01-04,APAC,India,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,17408,51755.5935,14.485582909979033,Nielsen
+2026-01-04,APAC,India,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,24518,161467.267,45.19216813495186,Nielsen
+2026-01-04,APAC,India,Suavitel,Home Care,Suavitel Field Flowers Fabric Softener 2L,15317,144067.5145,40.32224895506911,Nielsen
+2026-01-05,APAC,ANZ,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,29043,140873.44700000001,100.0,Nielsen
+2026-01-05,APAC,ASEAN,Palmolive,Personal Care,Palmolive Milky Castor Oil Soap 150g,21298,189380.6915,100.0,Nielsen
+2026-01-05,APAC,Greater China,Protex,Personal Care,Protex Ultra Body Wash 400ml,25645,237965.6305,100.0,Nielsen
+2026-01-06,APAC,ASEAN,Protex,Personal Care,Protex Balance Intimate Wash 250ml,25051,57069.8245,100.0,Nielsen
+2026-01-06,APAC,Greater China,Fabuloso,Home Care,Fabuloso Antibacterial Wipes 50ct,35665,358231.952,97.14541029663712,Nielsen
+2026-01-06,APAC,Greater China,Protex,Personal Care,Protex Deep Clean Soap 100g,1461,10526.542000000001,2.854589703362874,Nielsen
+2026-01-06,APAC,India,Fabuloso,Home Care,Fabuloso Citrus Energy Cleaner 2L,17342,63827.9265,100.0,Nielsen
+2026-01-07,APAC,ANZ,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,24553,163397.5655,27.17817043240008,Nielsen
+2026-01-07,APAC,ANZ,Competitor,Oral Care,Crest Gum Detoxify 100g,39394,368570.527,61.3049072580308,Nielsen
+2026-01-07,APAC,ANZ,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,25195,69240.75600000001,11.516922309569102,Nielsen
+2026-01-07,APAC,ASEAN,Palmolive,Personal Care,Palmolive Milky Castor Oil Soap 150g,25415,204796.5725,79.9683757656912,Nielsen
+2026-01-07,APAC,ASEAN,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,17857,51300.379,20.03162423430878,Nielsen
+2026-01-07,APAC,India,Fabuloso,Home Care,Fabuloso Apple Scented Degreaser 1L,16904,150509.463,100.0,Nielsen
+2026-01-08,APAC,ANZ,Competitor,Oral Care,Sensodyne Rapid Relief 90g,19424,150889.908,32.420662862804626,Nielsen
+2026-01-08,APAC,ANZ,Suavitel,Home Care,Suavitel Morning Sun Fabric Conditioner 1.5L,30910,314522.87100000004,67.57933713719537,Nielsen
+2026-01-08,APAC,ASEAN,Fabuloso,Home Care,Fabuloso Antibacterial Wipes 50ct,22653,231311.002,100.0,Nielsen
+2026-01-08,APAC,India,Colgate,Oral Care,Colgate Charcoal Deep Clean 120g,19222,62009.48,27.80413622928567,Nielsen
+2026-01-08,APAC,India,Protex,Personal Care,Protex Herbal Bar Soap 100g,35860,161013.021,72.19586377071433,Nielsen
+2026-01-09,APAC,ANZ,Colgate,Oral Care,Colgate Plax Mouthwash 500ml,40482,348900.0775,51.34259071676781,Nielsen
+2026-01-09,APAC,ANZ,Ajax,Home Care,Ajax Spray n Wipe Multipurpose 500ml,39484,330652.8485,48.6574092832322,Nielsen
+2026-01-09,APAC,ASEAN,Competitor,Oral Care,Crest Cavity Protection 150g,29969,92793.78550000001,100.0,Nielsen
+2026-01-09,APAC,Greater China,Ajax,Home Care,Ajax Spray n Wipe Multipurpose 500ml,21698,186966.689,73.01883327585233,Nielsen
+2026-01-09,APAC,Greater China,Colgate,Oral Care,Colgate Charcoal Deep Clean 120g,21739,69086.004,26.98116672414767,Nielsen
+2026-01-09,APAC,India,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,37981,240129.864,56.971466919672665,Nielsen
+2026-01-09,APAC,India,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,15348,49493.002,11.742350073534764,Nielsen
+2026-01-09,APAC,India,Ajax,Home Care,Ajax Fete des Fleurs Floor Cleaner 1L,13219,131868.5875,31.286183006792566,Nielsen
+2026-01-10,APAC,ANZ,Palmolive,Personal Care,Palmolive Antibacterial Bar Soap 3x90g,36644,157129.0305,20.477942741144986,Nielsen
+2026-01-10,APAC,ANZ,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,37837,429841.30799999996,56.01934706141311,Nielsen
+2026-01-10,APAC,ANZ,Colgate,Oral Care,Colgate Total Advanced 120g,21254,180338.33350000004,23.5027101974419,Nielsen
+2026-01-10,APAC,ASEAN,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,22950,277568.9215,79.54152595807895,Nielsen
+2026-01-10,APAC,ASEAN,Colgate,Oral Care,Colgate Optic White 100g,25895,71392.1,20.45847404192104,Nielsen
+2026-01-10,APAC,India,Protex,Personal Care,Protex Fresh Liquid Hand Wash 300ml,19430,156664.79400000002,16.784034016366945,Nielsen
+2026-01-10,APAC,India,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,17951,216019.102,23.14286358524839,Nielsen
+2026-01-10,APAC,India,Competitor,Oral Care,Sensodyne Daily Sensitivity 110g,33448,339026.3435,36.321049142339554,Nielsen
+2026-01-10,APAC,India,Competitor,Oral Care,Crest Gum Detoxify 100g,22612,221705.37350000002,23.75205325604512,Nielsen
+2026-01-11,APAC,ANZ,Competitor,Oral Care,Sensodyne Repair and Protect 100g,26357,166215.99800000002,38.013031973311,Nielsen
+2026-01-11,APAC,ANZ,Competitor,Oral Care,Sensodyne Repair and Protect 100g,40930,271044.566,61.98696802668899,Nielsen
+2026-01-11,APAC,ASEAN,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,15296,101190.8365,42.07331110117402,Nielsen
+2026-01-11,APAC,ASEAN,Palmolive,Personal Care,Palmolive Antibacterial Bar Soap 3x90g,32092,139319.91449999998,57.92668889882597,Nielsen
+2026-01-11,APAC,Greater China,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,27060,293833.1175,64.01955667658348,Nielsen
+2026-01-11,APAC,Greater China,Palmolive,Personal Care,Palmolive Milky Castor Oil Soap 150g,18908,165140.87850000002,35.98044332341652,Nielsen
+2026-01-11,APAC,India,Suavitel,Home Care,Suavitel Field Flowers Fabric Softener 2L,15264,161443.0155,100.0,Nielsen
+2026-01-12,APAC,ANZ,Fabuloso,Home Care,Fabuloso Antibacterial Wipes 50ct,19020,187504.7525,81.52249770758569,Nielsen
+2026-01-12,APAC,ANZ,Colgate,Oral Care,Colgate Optic White 100g,15204,42498.937000000005,18.477502292414314,Nielsen
+2026-01-12,APAC,ASEAN,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,31073,216900.359,47.51033471554775,Nielsen
+2026-01-12,APAC,ASEAN,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,22388,76701.3065,16.80082394393279,Nielsen
+2026-01-12,APAC,ASEAN,Colgate,Oral Care,Colgate Total Advanced 120g,18340,162931.34,35.68884134051947,Nielsen
+2026-01-12,APAC,India,Fabuloso,Home Care,Fabuloso Lavender Multipurpose Cleaner 1.5L,18533,107173.508,17.144377144537685,Nielsen
+2026-01-12,APAC,India,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,24870,312103.194,49.92665599740201,Nielsen
+2026-01-12,APAC,India,Competitor,Oral Care,Sensodyne Repair and Protect 100g,34627,205846.66700000002,32.9289668580603,Nielsen
+2026-01-13,APAC,ANZ,Competitor,Oral Care,Sensodyne Daily Sensitivity 110g,33468,361102.352,81.51536845948694,Nielsen
+2026-01-13,APAC,ANZ,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,28469,81884.4845,18.484631540513057,Nielsen
+2026-01-13,APAC,Greater China,Competitor,Oral Care,Crest Pro-Health Advanced 110g,20197,155420.304,31.969584498764974,Nielsen
+2026-01-13,APAC,Greater China,Competitor,Oral Care,Oral-B Glide Floss 50m,21045,104367.627,21.468171046120744,Nielsen
+2026-01-13,APAC,Greater China,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,19666,226362.59750000003,46.56224445511428,Nielsen
+2026-01-13,APAC,India,Colgate,Oral Care,Colgate Plax Mouthwash 500ml,27663,276917.97250000003,48.709945929981046,Nielsen
+2026-01-13,APAC,India,Competitor,Oral Care,Crest 3D White Deluxe 125g,25854,291585.9895,51.290054070018954,Nielsen
+2026-01-13,LATAM,Mexico,Palmolive,Personal Care,Palmolive Antibacterial Bar Soap 3x90g,41495,197826.946,100.0,Kantar
+2026-01-13,LATAM,Southern Cone,Competitor,Oral Care,Oral-B Clinical Mouthwash 500ml,45394,190530.214,24.830060561352813,Kantar
+2026-01-13,LATAM,Southern Cone,Competitor,Oral Care,Sensodyne Whitening Plus 100g,49356,414930.998,54.07416279458208,Kantar
+2026-01-13,LATAM,Southern Cone,Protex,Personal Care,Protex Herbal Bar Soap 100g,32991,161875.676,21.095776644065104,Kantar
+2026-01-14,APAC,ASEAN,Fabuloso,Home Care,Fabuloso Citrus Energy Cleaner 2L,46033,147724.681,38.070570065011964,Nielsen
+2026-01-14,APAC,ASEAN,Competitor,Oral Care,Crest Gum Detoxify 100g,25070,240303.869,61.92942993498802,Nielsen
+2026-01-14,APAC,Greater China,Colgate,Oral Care,Colgate Optic White 100g,23762,66575.912,100.0,Nielsen
+2026-01-14,APAC,India,Fabuloso,Home Care,Fabuloso Citrus Energy Cleaner 2L,25826,90706.629,15.607700227634144,Nielsen
+2026-01-14,APAC,India,Competitor,Oral Care,Sensodyne Repair and Protect 100g,20507,121948.39800000002,20.983406176677775,Nielsen
+2026-01-14,APAC,India,Competitor,Oral Care,Crest 3D White Deluxe 125g,16081,182503.78900000002,31.403045847061456,Nielsen
+2026-01-14,APAC,India,Fabuloso,Home Care,Fabuloso Citrus Energy Cleaner 2L,26190,83843.7665,14.426821809106741,Nielsen
+2026-01-14,APAC,India,Colgate,Oral Care,Colgate Max Fresh 150g,20861,102163.3015,17.579025939519873,Nielsen
+2026-01-14,LATAM,Andean,Suavitel,Home Care,Suavitel Complete Vanilla Softener 3L,17767,150104.15600000002,37.850851922176446,Kantar
+2026-01-14,LATAM,Andean,Colgate,Oral Care,Colgate Max Fresh 150g,31289,140501.998,35.42953415005998,Kantar
+2026-01-14,LATAM,Andean,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,42464,105961.29,26.719613927763568,Kantar
+2026-01-14,LATAM,Mexico,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,49410,177654.68600000002,100.0,Kantar
+2026-01-15,APAC,ANZ,Protex,Personal Care,Protex Ultra Body Wash 400ml,36170,361341.68850000005,52.06634371332874,Nielsen
+2026-01-15,APAC,ANZ,Ajax,Home Care,Ajax Spray n Wipe Multipurpose 500ml,28759,257775.74550000002,37.1433493375137,Nielsen
+2026-01-15,APAC,ANZ,Colgate,Oral Care,Colgate Optic White 100g,26799,74884.992,10.79030694915755,Nielsen
+2026-01-15,APAC,ASEAN,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,34647,87599.88249999999,25.713636184112993,Nielsen
+2026-01-15,APAC,ASEAN,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,20998,253074.9325,74.286363815887,Nielsen
+2026-01-15,APAC,India,Competitor,Oral Care,Sensodyne Repair and Protect 100g,26162,171204.605,100.0,Nielsen
+2026-01-15,LATAM,Andean,Colgate,Oral Care,Colgate Charcoal Deep Clean 120g,29900,87865.766,100.0,Kantar
+2026-01-15,LATAM,Caricam,Palmolive,Personal Care,Palmolive Antibacterial Bar Soap 3x90g,38013,149285.43000000002,28.86446510142217,Kantar
+2026-01-15,LATAM,Caricam,Colgate,Oral Care,Colgate Total Advanced 120g,44799,367909.08400000003,71.13553489857782,Kantar
+2026-01-15,LATAM,Mexico,Competitor,Oral Care,Crest 3D White Deluxe 125g,19522,236315.99800000002,55.22168139379604,Kantar
+2026-01-15,LATAM,Mexico,Ajax,Home Care,Ajax Bathroom Power Cleaner 750ml,35880,191624.608,44.77831860620397,Kantar
+2026-01-15,LATAM,Southern Cone,Colgate,Oral Care,Colgate Sensitive Pro-Relief 110g,48615,219588.51,100.0,Kantar
+2026-01-16,APAC,ANZ,Fabuloso,Home Care,Fabuloso Apple Scented Degreaser 1L,33712,260615.8035,100.0,Nielsen
+2026-01-16,APAC,ASEAN,Suavitel,Home Care,Suavitel Field Flowers Fabric Softener 2L,23525,257255.0045,60.36231180937136,Nielsen
+2026-01-16,APAC,ASEAN,Colgate,Oral Care,Colgate Max Fresh 150g,36941,168929.8065,39.637688190628644,Nielsen
+2026-01-16,APAC,Greater China,Competitor,Oral Care,Sensodyne Whitening Plus 100g,21437,193425.011,100.0,Nielsen
+2026-01-16,LATAM,Andean,Protex,Personal Care,Protex Balance Intimate Wash 250ml,52436,139014.102,100.0,Kantar
+2026-01-16,LATAM,Caricam,Fabuloso,Home Care,Fabuloso Lavender Multipurpose Cleaner 1.5L,56641,300463.264,100.0,Kantar
+2026-01-17,APAC,ANZ,Colgate,Oral Care,Colgate Max Fresh 150g,30551,167607.6025,39.0917198298882,Nielsen
+2026-01-17,APAC,ANZ,Competitor,Oral Care,Oral-B Clinical Mouthwash 500ml,29273,138810.646,32.37530280189881,Nielsen
+2026-01-17,APAC,ANZ,Competitor,Oral Care,Oral-B Glide Floss 50m,25642,122336.4935,28.532977368212986,Nielsen
+2026-01-17,APAC,ASEAN,Competitor,Oral Care,Oral-B Glide Floss 50m,20740,101185.9225,25.802601425745653,Nielsen
+2026-01-17,APAC,ASEAN,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,14565,66437.30600000001,16.94163856161217,Nielsen
+2026-01-17,APAC,ASEAN,Ajax,Home Care,Ajax Spray n Wipe Multipurpose 500ml,27566,224530.72850000003,57.25576001264218,Nielsen
+2026-01-17,APAC,India,Protex,Personal Care,Protex Balance Intimate Wash 250ml,30940,79138.189,100.0,Nielsen
+2026-01-17,LATAM,Andean,Colgate,Oral Care,Colgate Total Advanced 120g,52204,400982.98,100.0,Kantar
+2026-01-17,LATAM,Brazil,Competitor,Oral Care,Oral-B Glide Floss 50m,28451,141448.268,26.33082358761371,Kantar
+2026-01-17,LATAM,Brazil,Palmolive,Personal Care,Palmolive Naturals Shampoo 350ml,53719,395748.25200000004,73.66917641238629,Kantar
+2026-01-17,LATAM,Caricam,Suavitel,Home Care,Suavitel Complete Vanilla Softener 3L,40266,323634.248,100.0,Kantar
+2026-01-17,LATAM,Southern Cone,Ajax,Home Care,Ajax Bathroom Power Cleaner 750ml,34962,235751.12200000003,26.12723684128953,Kantar
+2026-01-17,LATAM,Southern Cone,Competitor,Oral Care,Crest Pro-Health Advanced 110g,38672,319123.928,35.36707006034367,Kantar
+2026-01-17,LATAM,Southern Cone,Fabuloso,Home Care,Fabuloso Antibacterial Wipes 50ct,36492,347444.332,38.505693098366805,Kantar
+2026-01-18,APAC,Greater China,Protex,Personal Care,Protex Deep Clean Soap 100g,33663,237591.8285,100.0,Nielsen
+2026-01-18,APAC,India,Fabuloso,Home Care,Fabuloso Ocean Paradise Floor Cleaner 1L,37560,119073.2985,33.97551851933183,Nielsen
+2026-01-18,APAC,India,Ajax,Home Care,Ajax Spray n Wipe Multipurpose 500ml,24365,231394.6375,66.02448148066819,Nielsen
+2026-01-18,LATAM,Andean,Competitor,Oral Care,Crest Gum Detoxify 100g,48437,479608.27,100.0,Kantar
+2026-01-18,LATAM,Caricam,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,46625,480509.08400000003,24.027295940288415,Kantar
+2026-01-18,LATAM,Caricam,Suavitel,Home Care,Suavitel Morning Sun Fabric Conditioner 1.5L,37440,365689.226,18.285862947966685,Kantar
+2026-01-18,LATAM,Caricam,Palmolive,Personal Care,Palmolive Milky Castor Oil Soap 150g,27122,213808.32000000004,10.691235504583899,Kantar
+2026-01-18,LATAM,Caricam,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,72251,939840.0660000001,46.995605607161,Kantar
+2026-01-18,LATAM,Mexico,Colgate,Oral Care,Colgate Optic White 100g,22594,63333.496,11.308423226436986,Kantar
+2026-01-18,LATAM,Mexico,Suavitel,Home Care,Suavitel Complete Vanilla Softener 3L,58536,496722.4440000001,88.69157677356301,Kantar
+2026-01-18,LATAM,Southern Cone,Competitor,Oral Care,Crest Pro-Health Advanced 110g,33015,288751.8,23.986345875794456,Kantar
+2026-01-18,LATAM,Southern Cone,Competitor,Oral Care,Sensodyne Daily Sensitivity 110g,26518,281658.82,23.39713856498257,Kantar
+2026-01-18,LATAM,Southern Cone,Palmolive,Personal Care,Palmolive Naturals Shampoo 350ml,53680,412677.882,34.28077128157224,Kantar
+2026-01-18,LATAM,Southern Cone,Palmolive,Personal Care,Palmolive Milky Castor Oil Soap 150g,27278,220728.876,18.335744277650722,Kantar
+2026-01-19,APAC,ASEAN,Ajax,Home Care,Ajax Spray n Wipe Multipurpose 500ml,10120,82604.1125,18.398833392067274,Nielsen
+2026-01-19,APAC,ASEAN,Suavitel,Home Care,Suavitel Morning Sun Fabric Conditioner 1.5L,9465,80624.9405,17.958002363439675,Nielsen
+2026-01-19,APAC,ASEAN,Competitor,Oral Care,Sensodyne Whitening Plus 100g,32842,285734.8065,63.64316424449304,Nielsen
+2026-01-19,APAC,Greater China,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,20804,89322.7335,18.977724832471225,Nielsen
+2026-01-19,APAC,Greater China,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,32447,381348.721,81.02227516752878,Nielsen
+2026-01-19,APAC,India,Colgate,Oral Care,Colgate Charcoal Deep Clean 120g,6282,19170.008,100.0,Nielsen
+2026-01-19,LATAM,Andean,Competitor,Oral Care,Oral-B Clinical Mouthwash 500ml,36807,168522.11800000002,100.0,Kantar
+2026-01-19,LATAM,Mexico,Colgate,Oral Care,Colgate Max Fresh 150g,57728,333159.832,100.0,Kantar
+2026-01-19,LATAM,Southern Cone,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,40173,234078.934,100.0,Kantar
+2026-01-20,APAC,ANZ,Ajax,Home Care,Ajax Spray n Wipe Multipurpose 500ml,19070,160233.333,40.16743785222893,Nielsen
+2026-01-20,APAC,ANZ,Colgate,Oral Care,Colgate Total Advanced 120g,30793,238680.16900000002,59.83256214777107,Nielsen
+2026-01-20,APAC,ASEAN,Competitor,Oral Care,Crest Pro-Health Advanced 110g,38571,296434.385,59.03749647499,Nielsen
+2026-01-20,APAC,ASEAN,Ajax,Home Care,Ajax Bathroom Power Cleaner 750ml,22852,121347.031,24.16732092301979,Nielsen
+2026-01-20,APAC,ASEAN,Competitor,Oral Care,Crest Pro-Health Advanced 110g,10371,84330.636,16.795182601990202,Nielsen
+2026-01-20,APAC,Greater China,Fabuloso,Home Care,Fabuloso Antibacterial Wipes 50ct,19639,202516.7495,100.0,Nielsen
+2026-01-20,APAC,India,Competitor,Oral Care,Crest Cavity Protection 150g,29174,83648.90950000001,41.27328470235915,Nielsen
+2026-01-20,APAC,India,Protex,Personal Care,Protex Herbal Bar Soap 100g,28226,119021.9225,58.726715297640865,Nielsen
+2026-01-20,LATAM,Caricam,Colgate,Oral Care,Colgate Sensitive Pro-Relief 110g,26226,126626.26000000001,31.051442408461718,Kantar
+2026-01-20,LATAM,Caricam,Competitor,Oral Care,Oral-B Clinical Mouthwash 500ml,35426,154909.704,37.98714225838978,Kantar
+2026-01-20,LATAM,Caricam,Competitor,Oral Care,Oral-B Glide Floss 50m,29186,126259.13400000002,30.96141533314852,Kantar
+2026-01-20,LATAM,Mexico,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,28284,89270.51800000001,26.910540687594057,Kantar
+2026-01-20,LATAM,Mexico,Protex,Personal Care,Protex Herbal Bar Soap 100g,56428,242460.15600000002,73.08945931240595,Kantar
+2026-01-21,APAC,ANZ,Colgate,Oral Care,Colgate Sensitive Pro-Relief 110g,8735,43577.248,30.936184548990433,Nielsen
+2026-01-21,APAC,ANZ,Fabuloso,Home Care,Fabuloso Ocean Paradise Floor Cleaner 1L,30278,97284.49250000001,69.06381545100957,Nielsen
+2026-01-21,APAC,ASEAN,Colgate,Oral Care,Colgate Plax Mouthwash 500ml,30583,314391.22000000003,100.0,Nielsen
+2026-01-21,APAC,India,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,15217,48642.191,15.038688568682822,Nielsen
+2026-01-21,APAC,India,Competitor,Oral Care,Sensodyne Daily Sensitivity 110g,27511,274804.8355,84.96131143131717,Nielsen
+2026-01-21,LATAM,Mexico,Competitor,Oral Care,Crest Gum Detoxify 100g,52636,529895.898,100.0,Kantar
+2026-01-21,LATAM,Southern Cone,Colgate,Oral Care,Colgate Sensitive Pro-Relief 110g,37028,173008.96200000003,49.24165125150766,Kantar
+2026-01-21,LATAM,Southern Cone,Palmolive,Personal Care,Palmolive Antibacterial Bar Soap 3x90g,41547,178337.83000000002,50.758348748492345,Kantar
+2026-01-22,APAC,ANZ,Colgate,Oral Care,Colgate Triple Action 160g,17298,191627.0655,100.0,Nielsen
+2026-01-22,APAC,ASEAN,Competitor,Oral Care,Crest Cavity Protection 150g,32435,100630.71200000001,100.0,Nielsen
+2026-01-22,APAC,Greater China,Competitor,Oral Care,Oral-B CrossAction Toothbrush 2pk,29671,151022.8395,23.6237152206697,Nielsen
+2026-01-22,APAC,Greater China,Competitor,Oral Care,Crest Gum Detoxify 100g,29614,262378.324,41.0424729582217,Nielsen
+2026-01-22,APAC,Greater China,Competitor,Oral Care,Crest Cavity Protection 150g,36364,98762.9305,15.448970183683993,Nielsen
+2026-01-22,APAC,Greater China,Ajax,Home Care,Ajax Bleach Disinfectant 2L,29591,110703.177,17.31672067701648,Nielsen
+2026-01-22,APAC,Greater China,Competitor,Oral Care,Oral-B Glide Floss 50m,3356,16417.609,2.568120960408136,Nielsen
+2026-01-22,LATAM,Andean,Suavitel,Home Care,Suavitel Complete Vanilla Softener 3L,55142,455624.964,71.92895246108478,Kantar
+2026-01-22,LATAM,Andean,Colgate,Oral Care,Colgate Charcoal Deep Clean 120g,48458,177812.544,28.071047538915238,Kantar
+2026-01-22,LATAM,Brazil,Competitor,Oral Care,Oral-B Glide Floss 50m,22271,111849.978,100.0,Kantar
+2026-01-22,LATAM,Caricam,Protex,Personal Care,Protex Deep Clean Soap 100g,20993,148126.154,100.0,Kantar
+2026-01-22,LATAM,Mexico,Competitor,Oral Care,Crest Cavity Protection 150g,28047,76318.986,100.0,Kantar
+2026-01-23,APAC,ASEAN,Fabuloso,Home Care,Fabuloso Ocean Paradise Floor Cleaner 1L,14777,49860.0375,100.0,Nielsen
+2026-01-23,APAC,Greater China,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,15898,76314.56300000001,53.36726876558706,Nielsen
+2026-01-23,APAC,Greater China,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,24689,66684.254,46.63273123441294,Nielsen
+2026-01-23,APAC,India,Protex,Personal Care,Protex Deep Clean Soap 100g,38978,300525.8555,100.0,Nielsen
+2026-01-23,LATAM,Brazil,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,57901,342471.57200000004,100.0,Kantar
+2026-01-23,LATAM,Mexico,Competitor,Oral Care,Sensodyne Repair and Protect 100g,23976,146930.236,100.0,Kantar
+2026-01-23,LATAM,Southern Cone,Ajax,Home Care,Ajax Fete des Fleurs Floor Cleaner 1L,62641,677345.5900000001,100.0,Kantar
+2026-01-24,APAC,ANZ,Colgate,Oral Care,Colgate Kids Cavity Protection 90g,29922,241215.2015,100.0,Nielsen
+2026-01-24,APAC,ASEAN,Ajax,Home Care,Ajax Spray n Wipe Multipurpose 500ml,42747,368518.293,55.96278515862433,Nielsen
+2026-01-24,APAC,ASEAN,Competitor,Oral Care,Crest Gum Detoxify 100g,29953,289987.698,44.037214841375686,Nielsen
+2026-01-24,APAC,India,Palmolive,Personal Care,Palmolive Antibacterial Bar Soap 3x90g,8728,37761.867,36.86069075051738,Nielsen
+2026-01-24,APAC,India,Competitor,Oral Care,Sensodyne Daily Sensitivity 110g,5770,64682.9495,63.13930924948262,Nielsen
+2026-01-24,LATAM,Brazil,Competitor,Oral Care,Crest Pro-Health Advanced 110g,54750,472202.87400000007,100.0,Kantar
+2026-01-24,LATAM,Caricam,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,49849,247977.00800000003,69.71672362891785,Kantar
+2026-01-24,LATAM,Caricam,Palmolive,Personal Care,Palmolive Aroma Therapy Shower Gel 400ml,37769,107715.278,30.283276371082167,Kantar
+2026-01-24,LATAM,Mexico,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,32238,374133.04000000004,100.0,Kantar
+2026-01-24,LATAM,Southern Cone,Protex,Personal Care,Protex Fresh Liquid Hand Wash 300ml,29173,243320.532,33.81579297588757,Kantar
+2026-01-24,LATAM,Southern Cone,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,36914,476226.492,66.18420702411244,Kantar
+2026-01-25,APAC,ASEAN,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,23015,100301.89000000001,34.2100336257318,Nielsen
+2026-01-25,APAC,ASEAN,Competitor,Oral Care,Oral-B Glide Floss 50m,44225,192892.47250000003,65.78996637426819,Nielsen
+2026-01-25,APAC,Greater China,Suavitel,Home Care,Suavitel Field Flowers Fabric Softener 2L,16348,150936.513,51.1277036322288,Nielsen
+2026-01-25,APAC,Greater China,Fabuloso,Home Care,Fabuloso Lavender Multipurpose Cleaner 1.5L,27160,144278.2185,48.8722963677712,Nielsen
+2026-01-25,LATAM,Andean,Protex,Personal Care,Protex Ultra Body Wash 400ml,41881,376132.142,100.0,Kantar
+2026-01-25,LATAM,Caricam,Colgate,Oral Care,Colgate Charcoal Deep Clean 120g,42246,158142.678,100.0,Kantar
+2026-01-25,LATAM,Southern Cone,Protex,Personal Care,Protex Deep Clean Soap 100g,23222,198195.55800000002,100.0,Kantar
+2026-01-26,APAC,ASEAN,Fabuloso,Home Care,Fabuloso Citrus Energy Cleaner 2L,23099,72953.88100000001,60.96092613764219,Nielsen
+2026-01-26,APAC,ASEAN,Palmolive,Personal Care,Palmolive Aroma Therapy Shower Gel 400ml,16043,46719.302500000005,39.03907386235781,Nielsen
+2026-01-26,APAC,Greater China,Palmolive,Personal Care,Palmolive Antibacterial Bar Soap 3x90g,31840,151892.9945,100.0,Nielsen
+2026-01-26,LATAM,Andean,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,28962,216674.91800000003,100.0,Kantar
+2026-01-26,LATAM,Brazil,Competitor,Oral Care,Crest Gum Detoxify 100g,60852,510797.756,100.0,Kantar
+2026-01-26,LATAM,Caricam,Ajax,Home Care,Ajax Bathroom Power Cleaner 750ml,68273,419266.406,78.40131051568298,Kantar
+2026-01-26,LATAM,Caricam,Fabuloso,Home Care,Fabuloso Ocean Paradise Floor Cleaner 1L,32284,115503.23400000001,21.598689484317024,Kantar
+2026-01-26,LATAM,Mexico,Competitor,Oral Care,Oral-B Glide Floss 50m,24831,129904.854,15.72015944743122,Kantar
+2026-01-26,LATAM,Mexico,Colgate,Oral Care,Colgate Plax Mouthwash 500ml,49512,478350.426,57.88655879222687,Kantar
+2026-01-26,LATAM,Mexico,Competitor,Oral Care,Oral-B CrossAction Toothbrush 2pk,35112,218103.094,26.393281760341914,Kantar
+2026-01-26,LATAM,Southern Cone,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,53839,671043.952,66.74746088351175,Kantar
+2026-01-26,LATAM,Southern Cone,Competitor,Oral Care,Sensodyne Whitening Plus 100g,39326,334303.582,33.25253911648825,Kantar
+2026-01-27,APAC,Greater China,Colgate,Oral Care,Colgate Max Fresh 150g,30047,161797.454,100.0,Nielsen
+2026-01-27,APAC,India,Ajax,Home Care,Ajax Bleach Disinfectant 2L,30667,125112.0585,46.467955413090586,Nielsen
+2026-01-27,APAC,India,Colgate,Oral Care,Colgate Sensitive Pro-Relief 110g,30803,144131.676,53.53204458690941,Nielsen
+2026-01-27,LATAM,Andean,Colgate,Oral Care,Colgate Total Advanced 120g,44656,437875.06799999997,57.28564495367125,Kantar
+2026-01-27,LATAM,Andean,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,19202,126377.898,16.533572984382115,Kantar
+2026-01-27,LATAM,Andean,Colgate,Oral Care,Colgate Charcoal Deep Clean 120g,57978,200118.402,26.180782061946623,Kantar
+2026-01-27,LATAM,Brazil,Palmolive,Personal Care,Palmolive Aroma Therapy Shower Gel 400ml,37483,100191.826,100.0,Kantar
+2026-01-27,LATAM,Mexico,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,30260,354562.96400000004,100.0,Kantar
+2026-01-28,APAC,ANZ,Palmolive,Personal Care,Palmolive Aroma Therapy Shower Gel 400ml,26518,78147.29000000001,100.0,Nielsen
+2026-01-28,APAC,ASEAN,Colgate,Oral Care,Colgate Charcoal Deep Clean 120g,21648,77332.4695,100.0,Nielsen
+2026-01-28,APAC,Greater China,Competitor,Oral Care,Oral-B Glide Floss 50m,35255,167722.048,35.19847927637293,Nielsen
+2026-01-28,APAC,Greater China,Colgate,Oral Care,Colgate Total Advanced 120g,25467,217325.1925,45.60829286108531,Nielsen
+2026-01-28,APAC,Greater China,Competitor,Oral Care,Sensodyne Repair and Protect 100g,15671,91456.4365,19.193227862541757,Nielsen
+2026-01-28,LATAM,Andean,Ajax,Home Care,Ajax Bleach Disinfectant 2L,37984,155979.414,100.0,Kantar
+2026-01-28,LATAM,Brazil,Protex,Personal Care,Protex Fresh Liquid Hand Wash 300ml,26160,223709.90800000002,17.983167086303546,Kantar
+2026-01-28,LATAM,Brazil,Colgate,Oral Care,Colgate Triple Action 160g,46244,535278.7400000001,43.0289704431242,Kantar
+2026-01-28,LATAM,Brazil,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,62764,238388.24800000002,19.163101596712323,Kantar
+2026-01-28,LATAM,Brazil,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,23583,246619.26400000002,19.82476087385993,Kantar
+2026-01-28,LATAM,Caricam,Competitor,Oral Care,Oral-B Glide Floss 50m,17969,96837.61600000001,100.0,Kantar
+2026-01-28,LATAM,Mexico,Fabuloso,Home Care,Fabuloso Ocean Paradise Floor Cleaner 1L,24088,95637.136,100.0,Kantar
+2026-01-29,APAC,ANZ,Colgate,Oral Care,Colgate Triple Action 160g,26458,281010.379,100.0,Nielsen
+2026-01-29,APAC,ASEAN,Colgate,Oral Care,Colgate Optic White 100g,31776,77826.4305,32.086766703718425,Nielsen
+2026-01-29,APAC,ASEAN,Suavitel,Home Care,Suavitel Complete Vanilla Softener 3L,22725,164723.5005,67.91323329628159,Nielsen
+2026-01-29,APAC,Greater China,Fabuloso,Home Care,Fabuloso Citrus Energy Cleaner 2L,13680,43446.7735,100.0,Nielsen
+2026-01-29,APAC,India,Competitor,Oral Care,Sensodyne Rapid Relief 90g,14020,110142.0515,100.0,Nielsen
+2026-01-29,LATAM,Brazil,Competitor,Oral Care,Sensodyne Daily Sensitivity 110g,39807,443205.01600000006,70.28394968376975,Kantar
+2026-01-29,LATAM,Brazil,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,26060,187387.05800000002,29.71605031623027,Kantar
+2026-01-29,LATAM,Caricam,Competitor,Oral Care,Crest 3D White Deluxe 125g,54791,605219.5160000001,100.0,Kantar
+2026-01-29,LATAM,Southern Cone,Competitor,Oral Care,Crest 3D White Deluxe 125g,38893,421273.23,100.0,Kantar
+2026-01-30,APAC,Greater China,Colgate,Oral Care,Colgate Kids Cavity Protection 90g,9625,90966.34950000001,30.250570623330674,Nielsen
+2026-01-30,APAC,Greater China,Competitor,Oral Care,Sensodyne Daily Sensitivity 110g,19490,209743.18300000002,69.74942937666933,Nielsen
+2026-01-30,APAC,India,Competitor,Oral Care,Crest Gum Detoxify 100g,8798,85024.71250000001,11.951669651646963,Nielsen
+2026-01-30,APAC,India,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,23423,264126.85000000003,37.12752168765181,Nielsen
+2026-01-30,APAC,India,Colgate,Oral Care,Colgate Kids Cavity Protection 90g,18450,166267.036,23.371660189153744,Nielsen
+2026-01-30,APAC,India,Ajax,Home Care,Ajax Bathroom Power Cleaner 750ml,34385,195985.8745,27.549148471547497,Nielsen
+2026-01-30,LATAM,Andean,Competitor,Oral Care,Sensodyne Repair and Protect 100g,34878,241403.46800000002,100.0,Kantar
+2026-01-30,LATAM,Caricam,Competitor,Oral Care,Sensodyne Daily Sensitivity 110g,19101,223563.054,100.0,Kantar
+2026-01-31,APAC,ANZ,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,38708,159668.9055,72.42852457253088,Nielsen
+2026-01-31,APAC,ANZ,Palmolive,Personal Care,Palmolive Milky Castor Oil Soap 150g,7261,60781.402500000004,27.571475427469128,Nielsen
+2026-01-31,APAC,ASEAN,Ajax,Home Care,Ajax Fete des Fleurs Floor Cleaner 1L,28392,271641.1425,100.0,Nielsen
+2026-01-31,APAC,India,Competitor,Oral Care,Crest Cavity Protection 150g,24288,72400.5165,38.42415160416836,Nielsen
+2026-01-31,APAC,India,Ajax,Home Care,Ajax Bathroom Power Cleaner 750ml,22263,116023.986,61.57584839583164,Nielsen
+2026-01-31,LATAM,Brazil,Colgate,Oral Care,Colgate Triple Action 160g,14456,153735.828,23.512461727245395,Kantar
+2026-01-31,LATAM,Brazil,Protex,Personal Care,Protex Ultra Body Wash 400ml,31125,297873.604,45.55699087662669,Kantar
+2026-01-31,LATAM,Brazil,Fabuloso,Home Care,Fabuloso Lavender Multipurpose Cleaner 1.5L,34500,202238.85400000002,30.93054739612792,Kantar
+2026-01-31,LATAM,Caricam,Competitor,Oral Care,Crest 3D White Deluxe 125g,56393,605991.674,55.618431720585605,Kantar
+2026-01-31,LATAM,Caricam,Ajax,Home Care,Ajax Bleach Disinfectant 2L,36048,136357.678,12.515023768165829,Kantar
+2026-01-31,LATAM,Caricam,Palmolive,Personal Care,Palmolive Naturals Shampoo 350ml,37673,258609.028,23.735356743771053,Kantar
+2026-01-31,LATAM,Caricam,Colgate,Oral Care,Colgate Charcoal Deep Clean 120g,25833,88593.51000000001,8.131187767477508,Kantar
+2026-01-31,LATAM,Mexico,Suavitel,Home Care,Suavitel Complete Vanilla Softener 3L,43444,319434.00600000005,37.839155071917915,Kantar
+2026-01-31,LATAM,Mexico,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,46874,524755.05,62.160844928082085,Kantar
+2026-01-31,LATAM,Southern Cone,Fabuloso,Home Care,Fabuloso Antibacterial Wipes 50ct,33997,376820.21,100.0,Kantar
+2026-02-01,APAC,ANZ,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,42765,255671.59149999998,57.51092827926894,Nielsen
+2026-02-01,APAC,ANZ,Protex,Personal Care,Protex Fresh Liquid Hand Wash 300ml,25113,188890.1625,42.48907172073107,Nielsen
+2026-02-01,APAC,ASEAN,Palmolive,Personal Care,Palmolive Antibacterial Bar Soap 3x90g,37768,159537.30000000002,39.58158553986028,Nielsen
+2026-02-01,APAC,ASEAN,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,21452,243522.097,60.418414460139736,Nielsen
+2026-02-01,APAC,Greater China,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,21296,72496.3785,100.0,Nielsen
+2026-02-01,LATAM,Andean,Fabuloso,Home Care,Fabuloso Apple Scented Degreaser 1L,23093,209907.68,38.05652333857,Kantar
+2026-02-01,LATAM,Andean,Colgate,Oral Care,Colgate Total Advanced 120g,22732,186303.782,33.77710728710287,Kantar
+2026-02-01,LATAM,Andean,Palmolive,Personal Care,Palmolive Antibacterial Bar Soap 3x90g,40184,155356.736,28.166369374327125,Kantar
+2026-02-01,LATAM,Mexico,Ajax,Home Care,Ajax Bathroom Power Cleaner 750ml,50177,294772.264,100.0,Kantar
+2026-02-01,LATAM,Southern Cone,Competitor,Oral Care,Crest Cavity Protection 150g,36332,103150.24,100.0,Kantar
+2026-02-02,APAC,Greater China,Fabuloso,Home Care,Fabuloso Ocean Paradise Floor Cleaner 1L,23733,72033.0065,16.43514646113748,Nielsen
+2026-02-02,APAC,Greater China,Ajax,Home Care,Ajax Bathroom Power Cleaner 750ml,30451,183937.507,41.96742596383924,Nielsen
+2026-02-02,APAC,Greater China,Suavitel,Home Care,Suavitel Complete Vanilla Softener 3L,26704,182315.85450000002,41.59742757502328,Nielsen
+2026-02-02,LATAM,Andean,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,21882,78926.884,100.0,Kantar
+2026-02-02,LATAM,Brazil,Protex,Personal Care,Protex Balance Intimate Wash 250ml,26254,63065.456000000006,100.0,Kantar
+2026-02-02,LATAM,Southern Cone,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,36118,183844.71000000002,100.0,Kantar
+2026-02-03,APAC,ANZ,Competitor,Oral Care,Sensodyne Rapid Relief 90g,12922,91215.7155,100.0,Nielsen
+2026-02-03,APAC,ASEAN,Colgate,Oral Care,Colgate Charcoal Deep Clean 120g,25111,90413.3165,100.0,Nielsen
+2026-02-03,APAC,Greater China,Ajax,Home Care,Ajax Bleach Disinfectant 2L,19636,77640.823,13.076080138474355,Nielsen
+2026-02-03,APAC,Greater China,Palmolive,Personal Care,Palmolive Milky Castor Oil Soap 150g,26976,250786.9,42.23692479508562,Nielsen
+2026-02-03,APAC,Greater China,Colgate,Oral Care,Colgate Total Advanced 120g,34418,265334.4915,44.68699506644002,Nielsen
+2026-02-03,APAC,India,Competitor,Oral Care,Oral-B Clinical Mouthwash 500ml,18523,81098.0495,68.85282224530445,Nielsen
+2026-02-03,APAC,India,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,13948,36686.5915,31.147177754695537,Nielsen
+2026-02-03,LATAM,Brazil,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,56382,210493.976,35.35670716294006,Kantar
+2026-02-03,LATAM,Brazil,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,18144,201723.548,33.88353695454583,Kantar
+2026-02-03,LATAM,Brazil,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,56895,183126.31000000003,30.759755882514106,Kantar
+2026-02-03,LATAM,Mexico,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,58135,642638.25,69.41987860488659,Kantar
+2026-02-03,LATAM,Mexico,Competitor,Oral Care,Crest Pro-Health Advanced 110g,31973,283088.304,30.5801213951134,Kantar
+2026-02-03,LATAM,Southern Cone,Colgate,Oral Care,Colgate Optic White 100g,44480,107896.854,19.305452307837122,Kantar
+2026-02-03,LATAM,Southern Cone,Competitor,Oral Care,Crest 3D White Deluxe 125g,46583,450996.314,80.69454769216287,Kantar
+2026-02-04,APAC,ANZ,Competitor,Oral Care,Sensodyne Repair and Protect 100g,14311,80370.732,30.452273120710466,Nielsen
+2026-02-04,APAC,ANZ,Competitor,Oral Care,Crest 3D White Deluxe 125g,17969,183552.85650000002,69.54772687928954,Nielsen
+2026-02-05,APAC,ANZ,Competitor,Oral Care,Oral-B Glide Floss 50m,38007,159422.8545,77.12143999975348,Nielsen
+2026-02-05,APAC,ANZ,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,11592,47293.791999999994,22.87856000024652,Nielsen
+2026-02-05,APAC,ASEAN,Competitor,Oral Care,Sensodyne Rapid Relief 90g,27183,223737.722,46.23966361899768,Nielsen
+2026-02-05,APAC,ASEAN,Suavitel,Home Care,Suavitel Field Flowers Fabric Softener 2L,24157,260127.65350000001,53.760336381002325,Nielsen
+2026-02-05,APAC,Greater China,Suavitel,Home Care,Suavitel Complete Vanilla Softener 3L,12862,93579.6875,16.483248811631825,Nielsen
+2026-02-05,APAC,Greater China,Suavitel,Home Care,Suavitel Field Flowers Fabric Softener 2L,19395,204702.5305,36.05657202693856,Nielsen
+2026-02-05,APAC,Greater China,Protex,Personal Care,Protex Ultra Body Wash 400ml,28584,269443.772,47.460179161429615,Nielsen
+2026-02-05,APAC,India,Suavitel,Home Care,Suavitel Morning Sun Fabric Conditioner 1.5L,21938,213573.5485,49.30620258883206,Nielsen
+2026-02-05,APAC,India,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,18407,60760.816999999995,14.027416660471653,Nielsen
+2026-02-05,APAC,India,Competitor,Oral Care,Crest Gum Detoxify 100g,17178,158823.2035,36.666380750696284,Nielsen
+2026-02-06,APAC,ANZ,Colgate,Oral Care,Colgate Kids Cavity Protection 90g,37398,302024.4955,100.0,Nielsen
+2026-02-06,APAC,ASEAN,Fabuloso,Home Care,Fabuloso Apple Scented Degreaser 1L,37226,313826.734,78.23826124737569,Nielsen
+2026-02-06,APAC,ASEAN,Colgate,Oral Care,Colgate Max Fresh 150g,18192,87289.96900000001,21.761738752624325,Nielsen
+2026-02-06,APAC,Greater China,Protex,Personal Care,Protex Deep Clean Soap 100g,25698,191989.72,24.068419157610542,Nielsen
+2026-02-06,APAC,Greater China,Competitor,Oral Care,Crest Gum Detoxify 100g,29499,278716.4055,34.94074200262675,Nielsen
+2026-02-06,APAC,Greater China,Ajax,Home Care,Ajax Fete des Fleurs Floor Cleaner 1L,23436,242902.075,30.450947870299274,Nielsen
+2026-02-06,APAC,Greater China,Competitor,Oral Care,Sensodyne Repair and Protect 100g,14125,84074.93250000001,10.539890969463436,Nielsen
+2026-02-06,APAC,India,Competitor,Oral Care,Sensodyne Daily Sensitivity 110g,35992,347718.68299999996,100.0,Nielsen
+2026-02-07,APAC,ASEAN,Fabuloso,Home Care,Fabuloso Citrus Energy Cleaner 2L,14602,46592.312,100.0,Nielsen
+2026-02-07,APAC,Greater China,Fabuloso,Home Care,Fabuloso Lavender Multipurpose Cleaner 1.5L,27567,150851.7075,100.0,Nielsen
+2026-02-07,APAC,India,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,18177,188687.7915,36.60615864961165,Nielsen
+2026-02-07,APAC,India,Protex,Personal Care,Protex Ultra Body Wash 400ml,10553,106433.171,20.648445308700573,Nielsen
+2026-02-07,APAC,India,Protex,Personal Care,Protex Deep Clean Soap 100g,27673,220332.71649999998,42.74539604168777,Nielsen
+2026-02-08,APAC,Greater China,Competitor,Oral Care,Sensodyne Repair and Protect 100g,25631,154692.96050000002,31.1171672058092,Nielsen
+2026-02-08,APAC,Greater China,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,27539,342437.641,68.8828327941908,Nielsen
+2026-02-09,APAC,ANZ,Competitor,Oral Care,Sensodyne Daily Sensitivity 110g,11020,107395.9315,33.03686082807445,Nielsen
+2026-02-09,APAC,ANZ,Palmolive,Personal Care,Palmolive Antibacterial Bar Soap 3x90g,22170,97478.2445,29.986007405797434,Nielsen
+2026-02-09,APAC,ANZ,Protex,Personal Care,Protex Herbal Bar Soap 100g,25060,120204.929,36.97713176612813,Nielsen
+2026-02-09,APAC,India,Suavitel,Home Care,Suavitel Morning Sun Fabric Conditioner 1.5L,21145,193024.78650000002,22.22032189958914,Nielsen
+2026-02-09,APAC,India,Colgate,Oral Care,Colgate Triple Action 160g,26667,298776.413,34.39407028104439,Nielsen
+2026-02-09,APAC,India,Fabuloso,Home Care,Fabuloso Antibacterial Wipes 50ct,24969,265209.14550000004,30.529926703091952,Nielsen
+2026-02-09,APAC,India,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,24392,111675.4795,12.855681116274505,Nielsen
+2026-02-10,APAC,ANZ,Colgate,Oral Care,Colgate Optic White 100g,22043,64793.2155,56.86532036971349,Nielsen
+2026-02-10,APAC,ANZ,Ajax,Home Care,Ajax Bleach Disinfectant 2L,13150,49148.3135,43.13467963028651,Nielsen
+2026-02-10,APAC,Greater China,Protex,Personal Care,Protex Herbal Bar Soap 100g,23676,97859.4435,28.500263028256455,Nielsen
+2026-02-10,APAC,Greater China,Competitor,Oral Care,Oral-B CrossAction Toothbrush 2pk,34084,181277.1675,52.79456708505913,Nielsen
+2026-02-10,APAC,Greater China,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,23286,64226.6885,18.70516988668441,Nielsen
+2026-02-10,APAC,India,Fabuloso,Home Care,Fabuloso Citrus Energy Cleaner 2L,26967,89785.7545,100.0,Nielsen
+2026-02-11,APAC,ANZ,Colgate,Oral Care,Colgate Kids Cavity Protection 90g,30053,283804.35850000003,74.99372865326751,Nielsen
+2026-02-11,APAC,ANZ,Colgate,Oral Care,Colgate Charcoal Deep Clean 120g,28179,94633.09700000001,25.006271346732483,Nielsen
+2026-02-11,APAC,ASEAN,Palmolive,Personal Care,Palmolive Aroma Therapy Shower Gel 400ml,15695,44575.355500000005,17.414011716979523,Nielsen
+2026-02-11,APAC,ASEAN,Fabuloso,Home Care,Fabuloso Antibacterial Wipes 50ct,19864,211398.72,82.58598828302048,Nielsen
+2026-02-11,APAC,Greater China,Ajax,Home Care,Ajax Bleach Disinfectant 2L,38831,147730.31,55.4630225814052,Nielsen
+2026-02-11,APAC,Greater China,Ajax,Home Care,Ajax Bathroom Power Cleaner 750ml,22678,118627.89250000002,44.536977418594795,Nielsen
+2026-02-11,APAC,India,Suavitel,Home Care,Suavitel Complete Vanilla Softener 3L,22570,165946.8655,100.0,Nielsen
+2026-02-12,APAC,ANZ,Palmolive,Personal Care,Palmolive Milky Castor Oil Soap 150g,19761,178560.5185,100.0,Nielsen
+2026-02-12,APAC,ASEAN,Fabuloso,Home Care,Fabuloso Apple Scented Degreaser 1L,29005,216368.93200000003,100.0,Nielsen
+2026-02-12,APAC,Greater China,Colgate,Oral Care,Colgate Charcoal Deep Clean 120g,31557,101989.121,100.0,Nielsen
+2026-02-13,APAC,ASEAN,Competitor,Oral Care,Sensodyne Whitening Plus 100g,37880,283582.0455,70.92191418521287,Nielsen
+2026-02-13,APAC,ASEAN,Colgate,Oral Care,Colgate Charcoal Deep Clean 120g,36425,116269.04250000001,29.07808581478713,Nielsen
+2026-02-13,APAC,Greater China,Competitor,Oral Care,Oral-B CrossAction Toothbrush 2pk,12073,64166.414000000004,100.0,Nielsen
+2026-02-13,APAC,India,Competitor,Oral Care,Crest Gum Detoxify 100g,25673,211131.3035,97.67912039849746,Nielsen
+2026-02-13,APAC,India,Fabuloso,Home Care,Fabuloso Citrus Energy Cleaner 2L,1366,5016.531,2.320879601502554,Nielsen
+2026-02-13,LATAM,Mexico,Palmolive,Personal Care,Palmolive Antibacterial Bar Soap 3x90g,24202,119726.76000000001,34.26002459337132,Kantar
+2026-02-13,LATAM,Mexico,Fabuloso,Home Care,Fabuloso Antibacterial Wipes 50ct,20846,229738.138,65.73997540662867,Kantar
+2026-02-13,LATAM,Southern Cone,Ajax,Home Care,Ajax Fete des Fleurs Floor Cleaner 1L,40765,487224.372,100.0,Kantar
+2026-02-14,APAC,ANZ,Colgate,Oral Care,Colgate Kids Cavity Protection 90g,34154,284714.95650000003,100.0,Nielsen
+2026-02-14,APAC,ASEAN,Suavitel,Home Care,Suavitel Complete Vanilla Softener 3L,14600,105218.52900000001,56.272298216587636,Nielsen
+2026-02-14,APAC,ASEAN,Fabuloso,Home Care,Fabuloso Citrus Energy Cleaner 2L,23145,81762.512,43.72770178341236,Nielsen
+2026-02-14,APAC,Greater China,Suavitel,Home Care,Suavitel Complete Vanilla Softener 3L,20962,151924.526,52.63939578731309,Nielsen
+2026-02-14,APAC,Greater China,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,31399,136689.2085,47.3606042126869,Nielsen
+2026-02-14,APAC,India,Competitor,Oral Care,Oral-B CrossAction Toothbrush 2pk,19950,108210.64800000002,38.47130572753111,Nielsen
+2026-02-14,APAC,India,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,27290,173065.60700000002,61.5286942724689,Nielsen
+2026-02-14,LATAM,Andean,Competitor,Oral Care,Sensodyne Whitening Plus 100g,50886,495087.146,100.0,Kantar
+2026-02-14,LATAM,Caricam,Competitor,Oral Care,Sensodyne Whitening Plus 100g,54666,535186.7980000001,100.0,Kantar
+2026-02-14,LATAM,Mexico,Competitor,Oral Care,Oral-B Clinical Mouthwash 500ml,42867,237618.41400000002,25.841453228454053,Kantar
+2026-02-14,LATAM,Mexico,Protex,Personal Care,Protex Ultra Body Wash 400ml,45432,541873.438,58.92976418830316,Kantar
+2026-02-14,LATAM,Mexico,Palmolive,Personal Care,Palmolive Aroma Therapy Shower Gel 400ml,45845,140032.34,15.228782583242792,Kantar
+2026-02-14,LATAM,Southern Cone,Palmolive,Personal Care,Palmolive Antibacterial Bar Soap 3x90g,42097,164863.838,32.62258593190837,Kantar
+2026-02-14,LATAM,Southern Cone,Ajax,Home Care,Ajax Fete des Fleurs Floor Cleaner 1L,34484,340503.328,67.37741406809164,Kantar
+2026-02-15,APAC,ASEAN,Colgate,Oral Care,Colgate Kids Cavity Protection 90g,29298,243503.013,51.117155118015845,Nielsen
+2026-02-15,APAC,ASEAN,Protex,Personal Care,Protex Deep Clean Soap 100g,33331,232859.59450000004,48.882844881984155,Nielsen
+2026-02-15,APAC,Greater China,Protex,Personal Care,Protex Fresh Liquid Hand Wash 300ml,19359,152558.2695,43.46992710432814,Nielsen
+2026-02-15,APAC,Greater China,Colgate,Oral Care,Colgate Kids Cavity Protection 90g,23430,198393.01950000002,56.530072895671864,Nielsen
+2026-02-15,APAC,India,Colgate,Oral Care,Colgate Kids Cavity Protection 90g,35587,326716.819,100.0,Nielsen
+2026-02-15,LATAM,Caricam,Colgate,Oral Care,Colgate Total Advanced 120g,29894,268169.54,100.0,Kantar
+2026-02-15,LATAM,Southern Cone,Ajax,Home Care,Ajax Spray n Wipe Multipurpose 500ml,42001,364232.152,100.0,Kantar
+2026-02-16,APAC,ANZ,Suavitel,Home Care,Suavitel Field Flowers Fabric Softener 2L,18755,203487.06300000002,100.0,Nielsen
+2026-02-16,APAC,ASEAN,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,19577,83613.816,100.0,Nielsen
+2026-02-16,APAC,India,Suavitel,Home Care,Suavitel Field Flowers Fabric Softener 2L,18317,181519.559,53.7686207403527,Nielsen
+2026-02-16,APAC,India,Fabuloso,Home Care,Fabuloso Lavender Multipurpose Cleaner 1.5L,18133,93935.1985,27.82491369051997,Nielsen
+2026-02-16,APAC,India,Palmolive,Personal Care,Palmolive Aroma Therapy Shower Gel 400ml,23214,62139.0965,18.406465569127334,Nielsen
+2026-02-16,LATAM,Andean,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,53920,390168.982,100.0,Kantar
+2026-02-16,LATAM,Brazil,Fabuloso,Home Care,Fabuloso Lavender Multipurpose Cleaner 1.5L,53284,313652.082,31.865672738720296,Kantar
+2026-02-16,LATAM,Brazil,Fabuloso,Home Care,Fabuloso Antibacterial Wipes 50ct,38732,453880.03200000006,46.11221602652042,Kantar
+2026-02-16,LATAM,Brazil,Ajax,Home Care,Ajax Bleach Disinfectant 2L,52218,216762.442,22.022111234759283,Kantar
+2026-02-16,LATAM,Caricam,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,41506,134470.912,12.2051494111909,Kantar
+2026-02-16,LATAM,Caricam,Colgate,Oral Care,Colgate Max Fresh 150g,44968,206723.67,18.76311569285499,Kantar
+2026-02-16,LATAM,Caricam,Protex,Personal Care,Protex Ultra Body Wash 400ml,64222,595976.61,54.09336087960085,Kantar
+2026-02-16,LATAM,Caricam,Protex,Personal Care,Protex Fresh Liquid Hand Wash 300ml,18602,164584.366,14.938374016353272,Kantar
+2026-02-16,LATAM,Mexico,Colgate,Oral Care,Colgate Triple Action 160g,37031,420442.51200000005,95.40764909713823,Kantar
+2026-02-16,LATAM,Mexico,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,1500,20237.576,4.59235090286176,Kantar
+2026-02-17,APAC,ANZ,Ajax,Home Care,Ajax Bleach Disinfectant 2L,19138,76076.104,100.0,Nielsen
+2026-02-17,APAC,ASEAN,Protex,Personal Care,Protex Deep Clean Soap 100g,32976,254345.66300000003,100.0,Nielsen
+2026-02-17,APAC,Greater China,Suavitel,Home Care,Suavitel Morning Sun Fabric Conditioner 1.5L,23271,224204.88350000003,55.85714605887564,Nielsen
+2026-02-17,APAC,Greater China,Protex,Personal Care,Protex Balance Intimate Wash 250ml,27578,76080.3225,18.954224456439466,Nielsen
+2026-02-17,APAC,Greater China,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,21574,101104.588,25.188629484684906,Nielsen
+2026-02-17,APAC,India,Protex,Personal Care,Protex Fresh Liquid Hand Wash 300ml,20724,161049.356,48.78146569135593,Nielsen
+2026-02-17,APAC,India,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,27823,169095.2055,51.21853430864407,Nielsen
+2026-02-17,LATAM,Andean,Colgate,Oral Care,Colgate Triple Action 160g,44027,541969.43,100.0,Kantar
+2026-02-17,LATAM,Brazil,Protex,Personal Care,Protex Deep Clean Soap 100g,41554,316087.66400000005,30.32146147589032,Kantar
+2026-02-17,LATAM,Brazil,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,40714,488215.76200000005,46.83325895124283,Kantar
+2026-02-17,LATAM,Brazil,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,37411,238151.814,22.84527957286684,Kantar
+2026-02-17,LATAM,Mexico,Protex,Personal Care,Protex Ultra Body Wash 400ml,32240,350017.50200000004,100.0,Kantar
+2026-02-17,LATAM,Southern Cone,Competitor,Oral Care,Crest Cavity Protection 150g,66891,198728.0,25.465292402329137,Kantar
+2026-02-17,LATAM,Southern Cone,Fabuloso,Home Care,Fabuloso Apple Scented Degreaser 1L,19849,193370.78000000003,24.778810508667426,Kantar
+2026-02-17,LATAM,Southern Cone,Suavitel,Home Care,Suavitel Complete Vanilla Softener 3L,43653,388288.882,49.75589708900344,Kantar
+2026-02-18,APAC,ASEAN,Protex,Personal Care,Protex Herbal Bar Soap 100g,18374,81426.1305,100.0,Nielsen
+2026-02-18,APAC,Greater China,Protex,Personal Care,Protex Fresh Liquid Hand Wash 300ml,21886,188186.23200000002,41.758283728799384,Nielsen
+2026-02-18,APAC,Greater China,Colgate,Oral Care,Colgate Triple Action 160g,25060,262469.81799999997,58.241716271200616,Nielsen
+2026-02-18,APAC,India,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,33116,416722.09150000004,77.93817418534174,Nielsen
+2026-02-18,APAC,India,Competitor,Oral Care,Oral-B Clinical Mouthwash 500ml,25762,117960.8105,22.061825814658278,Nielsen
+2026-02-18,LATAM,Andean,Protex,Personal Care,Protex Ultra Body Wash 400ml,46876,487015.038,100.0,Kantar
+2026-02-18,LATAM,Caricam,Palmolive,Personal Care,Palmolive Naturals Shampoo 350ml,41698,274046.34,42.71727483135352,Kantar
+2026-02-18,LATAM,Caricam,Ajax,Home Care,Ajax Spray n Wipe Multipurpose 500ml,39894,367488.826,57.282725168646486,Kantar
+2026-02-18,LATAM,Mexico,Fabuloso,Home Care,Fabuloso Antibacterial Wipes 50ct,30768,341340.51,100.0,Kantar
+2026-02-18,LATAM,Southern Cone,Competitor,Oral Care,Oral-B Glide Floss 50m,16879,90829.17800000001,22.829499785021735,Kantar
+2026-02-18,LATAM,Southern Cone,Protex,Personal Care,Protex Ultra Body Wash 400ml,31317,307029.64,77.17050021497826,Kantar
+2026-02-19,APAC,ASEAN,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,39544,116025.689,50.012096691608775,Nielsen
+2026-02-19,APAC,ASEAN,Ajax,Home Care,Ajax Bathroom Power Cleaner 750ml,21836,115969.5615,49.98790330839122,Nielsen
+2026-02-19,APAC,Greater China,Protex,Personal Care,Protex Herbal Bar Soap 100g,8114,35925.1425,100.0,Nielsen
+2026-02-19,APAC,India,Competitor,Oral Care,Oral-B CrossAction Toothbrush 2pk,21760,110809.699,100.0,Nielsen
+2026-02-19,LATAM,Caricam,Protex,Personal Care,Protex Fresh Liquid Hand Wash 300ml,25900,246151.47200000004,57.31974761056324,Kantar
+2026-02-19,LATAM,Caricam,Fabuloso,Home Care,Fabuloso Citrus Energy Cleaner 2L,46949,183284.25,42.68025238943675,Kantar
+2026-02-19,LATAM,Mexico,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,42388,129270.85200000001,38.26746656778469,Kantar
+2026-02-19,LATAM,Mexico,Palmolive,Personal Care,Palmolive Naturals Shampoo 350ml,32578,208537.902,61.73253343221532,Kantar
+2026-02-19,LATAM,Southern Cone,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,29868,340674.5,100.0,Kantar
+2026-02-20,APAC,ASEAN,Competitor,Oral Care,Crest 3D White Deluxe 125g,8259,94931.0765,100.0,Nielsen
+2026-02-20,APAC,India,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,27135,338066.0465,100.0,Nielsen
+2026-02-20,LATAM,Andean,Competitor,Oral Care,Crest Pro-Health Advanced 110g,61277,475614.176,56.21348035101468,Kantar
+2026-02-20,LATAM,Andean,Competitor,Oral Care,Sensodyne Whitening Plus 100g,37628,370471.44800000003,43.78651964898531,Kantar
+2026-02-20,LATAM,Brazil,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,43180,477498.914,50.940180024307146,Kantar
+2026-02-20,LATAM,Brazil,Competitor,Oral Care,Sensodyne Rapid Relief 90g,61454,459872.9480000001,49.059819975692854,Kantar
+2026-02-20,LATAM,Caricam,Protex,Personal Care,Protex Balance Intimate Wash 250ml,55812,126379.144,36.76136798173813,Kantar
+2026-02-20,LATAM,Caricam,Ajax,Home Care,Ajax Bleach Disinfectant 2L,52928,217403.34,63.238632018261875,Kantar
+2026-02-20,LATAM,Mexico,Palmolive,Personal Care,Palmolive Aroma Therapy Shower Gel 400ml,31807,91864.224,100.0,Kantar
+2026-02-21,APAC,ANZ,Competitor,Oral Care,Crest Gum Detoxify 100g,23429,205422.03500000003,34.78922550153169,Nielsen
+2026-02-21,APAC,ANZ,Fabuloso,Home Care,Fabuloso Lavender Multipurpose Cleaner 1.5L,34447,193671.504,32.79921565316396,Nielsen
+2026-02-21,APAC,ANZ,Suavitel,Home Care,Suavitel Field Flowers Fabric Softener 2L,9128,98411.534,16.666474208950625,Nielsen
+2026-02-21,APAC,ANZ,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,34803,92970.94950000002,15.745084636353715,Nielsen
+2026-02-21,APAC,ASEAN,Colgate,Oral Care,Colgate Kids Cavity Protection 90g,26491,222868.8605,100.0,Nielsen
+2026-02-21,APAC,India,Colgate,Oral Care,Colgate Plax Mouthwash 500ml,9380,79603.8555,100.0,Nielsen
+2026-02-21,LATAM,Andean,Fabuloso,Home Care,Fabuloso Ocean Paradise Floor Cleaner 1L,47576,166406.91000000003,100.0,Kantar
+2026-02-21,LATAM,Mexico,Fabuloso,Home Care,Fabuloso Ocean Paradise Floor Cleaner 1L,40217,147120.792,100.0,Kantar
+2026-02-22,APAC,ASEAN,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,29719,360880.611,100.0,Nielsen
+2026-02-22,APAC,Greater China,Protex,Personal Care,Protex Balance Intimate Wash 250ml,22777,55753.60050000001,100.0,Nielsen
+2026-02-22,APAC,India,Competitor,Oral Care,Sensodyne Whitening Plus 100g,30951,231901.5855,78.21498829104503,Nielsen
+2026-02-22,APAC,India,Colgate,Oral Care,Colgate Charcoal Deep Clean 120g,21554,64590.929000000004,21.78501170895497,Nielsen
+2026-02-22,LATAM,Andean,Colgate,Oral Care,Colgate Kids Cavity Protection 90g,32259,333991.55000000005,100.0,Kantar
+2026-02-22,LATAM,Brazil,Fabuloso,Home Care,Fabuloso Citrus Energy Cleaner 2L,49376,153231.894,100.0,Kantar
+2026-02-22,LATAM,Caricam,Competitor,Oral Care,Sensodyne Whitening Plus 100g,69157,597247.5599999999,86.43317241284993,Kantar
+2026-02-22,LATAM,Caricam,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,24483,93745.89000000001,13.566827587150069,Kantar
+2026-02-22,LATAM,Mexico,Ajax,Home Care,Ajax Spray n Wipe Multipurpose 500ml,41484,347685.782,100.0,Kantar
+2026-02-22,LATAM,Southern Cone,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,37460,184819.284,31.93824448825364,Kantar
+2026-02-22,LATAM,Southern Cone,Ajax,Home Care,Ajax Spray n Wipe Multipurpose 500ml,40473,393857.744,68.06175551174634,Kantar
+2026-02-23,APAC,ANZ,Fabuloso,Home Care,Fabuloso Ocean Paradise Floor Cleaner 1L,22160,70644.769,100.0,Nielsen
+2026-02-23,APAC,ASEAN,Fabuloso,Home Care,Fabuloso Antibacterial Wipes 50ct,19630,206175.4175,67.42075939823127,Nielsen
+2026-02-23,APAC,ASEAN,Ajax,Home Care,Ajax Bleach Disinfectant 2L,27094,99628.63949999999,32.579240601768724,Nielsen
+2026-02-23,APAC,Greater China,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,9150,44175.9045,46.3500563255756,Nielsen
+2026-02-23,APAC,Greater China,Protex,Personal Care,Protex Balance Intimate Wash 250ml,19609,51133.3745,53.64994367442439,Nielsen
+2026-02-23,APAC,India,Ajax,Home Care,Ajax Bleach Disinfectant 2L,16478,66834.8655,28.335183574870577,Nielsen
+2026-02-23,APAC,India,Ajax,Home Care,Ajax Spray n Wipe Multipurpose 500ml,20578,169037.492,71.66481642512943,Nielsen
+2026-02-23,LATAM,Brazil,Fabuloso,Home Care,Fabuloso Ocean Paradise Floor Cleaner 1L,38937,140358.338,15.243323686180442,Kantar
+2026-02-23,LATAM,Brazil,Protex,Personal Care,Protex Deep Clean Soap 100g,63410,514193.92400000006,55.84295548583134,Kantar
+2026-02-23,LATAM,Brazil,Suavitel,Home Care,Suavitel Complete Vanilla Softener 3L,30240,266233.39400000003,28.913720827988225,Kantar
+2026-02-23,LATAM,Mexico,Colgate,Oral Care,Colgate Total Advanced 120g,50183,396648.67400000006,63.09323691876142,Kantar
+2026-02-23,LATAM,Mexico,Palmolive,Personal Care,Palmolive Antibacterial Bar Soap 3x90g,53472,232021.994,36.90676308123858,Kantar
+2026-02-23,LATAM,Southern Cone,Colgate,Oral Care,Colgate Max Fresh 150g,64263,359558.728,100.0,Kantar
+2026-02-24,APAC,ANZ,Colgate,Oral Care,Colgate Plax Mouthwash 500ml,25825,259126.12050000002,100.0,Nielsen
+2026-02-24,APAC,ASEAN,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,23850,141581.64800000002,100.0,Nielsen
+2026-02-24,APAC,India,Fabuloso,Home Care,Fabuloso Citrus Energy Cleaner 2L,17946,66661.842,100.0,Nielsen
+2026-02-24,LATAM,Brazil,Competitor,Oral Care,Crest Cavity Protection 150g,27253,82905.85800000001,24.21185835807889,Kantar
+2026-02-24,LATAM,Brazil,Palmolive,Personal Care,Palmolive Aroma Therapy Shower Gel 400ml,41857,114263.21399999999,33.36947255170867,Kantar
+2026-02-24,LATAM,Brazil,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,28333,145249.328,42.41866909021244,Kantar
+2026-02-24,LATAM,Mexico,Competitor,Oral Care,Sensodyne Repair and Protect 100g,25433,161326.394,100.0,Kantar
+2026-02-24,LATAM,Southern Cone,Competitor,Oral Care,Oral-B CrossAction Toothbrush 2pk,49207,281575.582,100.0,Kantar
+2026-02-25,APAC,ANZ,Colgate,Oral Care,Colgate Optic White 100g,27865,70276.60250000001,11.315314693406227,Nielsen
+2026-02-25,APAC,ANZ,Competitor,Oral Care,Crest Gum Detoxify 100g,19135,177430.994,28.568363609693165,Nielsen
+2026-02-25,APAC,ANZ,Palmolive,Personal Care,Palmolive Milky Castor Oil Soap 150g,13191,102117.756,16.442094577985205,Nielsen
+2026-02-25,APAC,ANZ,Protex,Personal Care,Protex Ultra Body Wash 400ml,26472,271249.7515,43.67422711891539,Nielsen
+2026-02-25,APAC,ASEAN,Colgate,Oral Care,Colgate Total Advanced 120g,31202,261632.5595,39.777069260213445,Nielsen
+2026-02-25,APAC,ASEAN,Fabuloso,Home Care,Fabuloso Antibacterial Wipes 50ct,28360,315974.0675,48.03883121962447,Nielsen
+2026-02-25,APAC,ASEAN,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,27094,80140.5735,12.184099520162077,Nielsen
+2026-02-25,APAC,Greater China,Ajax,Home Care,Ajax Spray n Wipe Multipurpose 500ml,23737,200230.2575,100.0,Nielsen
+2026-02-25,APAC,India,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,13718,145379.27300000002,100.0,Nielsen
+2026-02-25,LATAM,Andean,Protex,Personal Care,Protex Herbal Bar Soap 100g,23298,98049.78000000001,49.139991092535965,Kantar
+2026-02-25,LATAM,Andean,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,20616,101481.758,50.860008907464035,Kantar
+2026-02-26,APAC,ASEAN,Fabuloso,Home Care,Fabuloso Apple Scented Degreaser 1L,22543,181495.32700000002,63.66641234174067,Nielsen
+2026-02-26,APAC,ASEAN,Protex,Personal Care,Protex Deep Clean Soap 100g,13585,103577.006,36.333587658259354,Nielsen
+2026-02-26,APAC,Greater China,Colgate,Oral Care,Colgate Plax Mouthwash 500ml,20364,206412.67400000003,33.24465487663098,Nielsen
+2026-02-26,APAC,Greater China,Palmolive,Personal Care,Palmolive Antibacterial Bar Soap 3x90g,21791,95491.44800000002,15.379773784771347,Nielsen
+2026-02-26,APAC,Greater China,Protex,Personal Care,Protex Fresh Liquid Hand Wash 300ml,38981,318985.6865,51.375571338597666,Nielsen
+2026-02-26,APAC,India,Competitor,Oral Care,Oral-B Glide Floss 50m,30185,148568.6735,22.47585463012378,Nielsen
+2026-02-26,APAC,India,Competitor,Oral Care,Crest 3D White Deluxe 125g,13460,131480.31650000002,19.89068361963039,Nielsen
+2026-02-26,APAC,India,Ajax,Home Care,Ajax Spray n Wipe Multipurpose 500ml,19077,160600.349,24.296037735513234,Nielsen
+2026-02-26,APAC,India,Colgate,Oral Care,Colgate Kids Cavity Protection 90g,27485,220365.22950000002,33.33742401473258,Nielsen
+2026-02-26,LATAM,Brazil,Palmolive,Personal Care,Palmolive Milky Castor Oil Soap 150g,50374,499142.07000000007,100.0,Kantar
+2026-02-26,LATAM,Mexico,Ajax,Home Care,Ajax Fete des Fleurs Floor Cleaner 1L,42106,389901.922,56.65395405089103,Kantar
+2026-02-26,LATAM,Mexico,Colgate,Oral Care,Colgate Total Advanced 120g,36722,298314.688,43.346045949108955,Kantar
+2026-02-26,LATAM,Southern Cone,Competitor,Oral Care,Sensodyne Daily Sensitivity 110g,40544,484791.4280000001,50.00605632736396,Kantar
+2026-02-26,LATAM,Southern Cone,Fabuloso,Home Care,Fabuloso Apple Scented Degreaser 1L,45939,395315.332,40.77663014920837,Kantar
+2026-02-26,LATAM,Southern Cone,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,26964,89358.668,9.217313523427675,Kantar
+2026-02-27,APAC,ANZ,Fabuloso,Home Care,Fabuloso Citrus Energy Cleaner 2L,22159,79261.0065,36.63637541111138,Nielsen
+2026-02-27,APAC,ANZ,Competitor,Oral Care,Sensodyne Repair and Protect 100g,21121,137084.103,63.36362458888861,Nielsen
+2026-02-27,APAC,ASEAN,Protex,Personal Care,Protex Fresh Liquid Hand Wash 300ml,35653,308666.1695,82.9903714635517,Nielsen
+2026-02-27,APAC,ASEAN,Fabuloso,Home Care,Fabuloso Citrus Energy Cleaner 2L,17319,63263.928,17.0096285364483,Nielsen
+2026-02-27,APAC,India,Suavitel,Home Care,Suavitel Field Flowers Fabric Softener 2L,11710,106780.4335,100.0,Nielsen
+2026-02-27,LATAM,Andean,Protex,Personal Care,Protex Herbal Bar Soap 100g,42976,175282.676,41.19909053126883,Kantar
+2026-02-27,LATAM,Andean,Fabuloso,Home Care,Fabuloso Citrus Energy Cleaner 2L,40537,154122.36200000002,36.22549181603655,Kantar
+2026-02-27,LATAM,Andean,Competitor,Oral Care,Crest Cavity Protection 150g,29474,96047.74200000001,22.57541765269462,Kantar
+2026-02-27,LATAM,Brazil,Colgate,Oral Care,Colgate Total Advanced 120g,36209,352905.744,70.36793732755848,Kantar
+2026-02-27,LATAM,Brazil,Colgate,Oral Care,Colgate Sensitive Pro-Relief 110g,33622,148609.23200000002,29.63206267244151,Kantar
+2026-02-27,LATAM,Caricam,Competitor,Oral Care,Sensodyne Rapid Relief 90g,35619,259646.46400000004,79.35826569572761,Kantar
+2026-02-27,LATAM,Caricam,Fabuloso,Home Care,Fabuloso Citrus Energy Cleaner 2L,18850,67536.17,20.641734304272394,Kantar
+2026-02-27,LATAM,Southern Cone,Colgate,Oral Care,Colgate Max Fresh 150g,34983,166044.28000000003,22.70236669381,Kantar
+2026-02-27,LATAM,Southern Cone,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,37502,137585.758,18.811381698675813,Kantar
+2026-02-27,LATAM,Southern Cone,Colgate,Oral Care,Colgate Charcoal Deep Clean 120g,51701,196992.608,26.933769852150096,Kantar
+2026-02-27,LATAM,Southern Cone,Colgate,Oral Care,Colgate Total Advanced 120g,22789,230773.698,31.55248175536409,Kantar
+2026-02-28,APAC,ASEAN,Competitor,Oral Care,Oral-B Clinical Mouthwash 500ml,17212,78725.114,30.211745905312736,Nielsen
+2026-02-28,APAC,ASEAN,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,26021,181852.723,69.78825409468726,Nielsen
+2026-02-28,APAC,Greater China,Palmolive,Personal Care,Palmolive Milky Castor Oil Soap 150g,24918,197794.09,72.19260972502745,Nielsen
+2026-02-28,APAC,Greater China,Fabuloso,Home Care,Fabuloso Ocean Paradise Floor Cleaner 1L,22789,76186.9875,27.807390274972548,Nielsen
+2026-02-28,APAC,India,Competitor,Oral Care,Sensodyne Whitening Plus 100g,20940,168814.776,100.0,Nielsen
+2026-02-28,LATAM,Andean,Palmolive,Personal Care,Palmolive Milky Castor Oil Soap 150g,42316,424606.91,33.0557564823078,Kantar
+2026-02-28,LATAM,Andean,Suavitel,Home Care,Suavitel Complete Vanilla Softener 3L,32630,264073.02,20.55815210983636,Kantar
+2026-02-28,LATAM,Andean,Competitor,Oral Care,Sensodyne Daily Sensitivity 110g,35819,434683.40599999996,33.84021427168044,Kantar
+2026-02-28,LATAM,Andean,Colgate,Oral Care,Colgate Max Fresh 150g,29428,161153.96200000003,12.5458771361754,Kantar
+2026-02-28,LATAM,Southern Cone,Fabuloso,Home Care,Fabuloso Apple Scented Degreaser 1L,40665,299865.216,48.122721107186564,Kantar
+2026-02-28,LATAM,Southern Cone,Suavitel,Home Care,Suavitel Complete Vanilla Softener 3L,46766,323260.84400000004,51.877278892813436,Kantar
+2026-03-01,APAC,ANZ,Protex,Personal Care,Protex Balance Intimate Wash 250ml,34883,89646.349,100.0,Nielsen
+2026-03-01,APAC,ASEAN,Competitor,Oral Care,Sensodyne Daily Sensitivity 110g,12657,128291.8325,100.0,Nielsen
+2026-03-01,APAC,Greater China,Competitor,Oral Care,Oral-B Clinical Mouthwash 500ml,1926,9087.8125,2.0355094764658705,Nielsen
+2026-03-01,APAC,Greater China,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,25119,306185.27550000005,68.58009337610821,Nielsen
+2026-03-01,APAC,Greater China,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,19354,131190.6895,29.38439714742592,Nielsen
+2026-03-01,APAC,India,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,31956,347067.31799999997,39.80525970032584,Nielsen
+2026-03-01,APAC,India,Competitor,Oral Care,Crest Pro-Health Advanced 110g,31582,258933.428,29.697156177164523,Nielsen
+2026-03-01,APAC,India,Colgate,Oral Care,Colgate Triple Action 160g,24832,265912.46499999997,30.49758412250964,Nielsen
+2026-03-01,LATAM,Brazil,Competitor,Oral Care,Sensodyne Whitening Plus 100g,61484,544601.956,100.0,Kantar
+2026-03-01,LATAM,Mexico,Protex,Personal Care,Protex Deep Clean Soap 100g,27730,194627.71200000003,100.0,Kantar
+2026-03-02,APAC,ANZ,Fabuloso,Home Care,Fabuloso Lavender Multipurpose Cleaner 1.5L,20157,116042.4395,61.9678073381697,Nielsen
+2026-03-02,APAC,ANZ,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,26485,71220.019,38.032192661830294,Nielsen
+2026-03-02,APAC,ASEAN,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,19208,217752.847,32.275136643675346,Nielsen
+2026-03-02,APAC,ASEAN,Competitor,Oral Care,Sensodyne Repair and Protect 100g,21708,135263.83000000002,20.04868664792646,Nielsen
+2026-03-02,APAC,ASEAN,Competitor,Oral Care,Crest Pro-Health Advanced 110g,25007,213090.80000000002,31.584132112449918,Nielsen
+2026-03-02,APAC,ASEAN,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,32436,108569.28550000001,16.09204459594827,Nielsen
+2026-03-02,APAC,India,Competitor,Oral Care,Sensodyne Rapid Relief 90g,29797,230298.12,41.14474725726885,Nielsen
+2026-03-02,APAC,India,Competitor,Oral Care,Crest Cavity Protection 150g,34575,100003.14349999999,17.866424894132386,Nielsen
+2026-03-02,APAC,India,Colgate,Oral Care,Colgate Charcoal Deep Clean 120g,23005,73385.884,13.111021702787893,Nielsen
+2026-03-02,APAC,India,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,14715,42231.7675,7.5450698425816105,Nielsen
+2026-03-02,APAC,India,Competitor,Oral Care,Sensodyne Rapid Relief 90g,15038,113807.746,20.332736303229265,Nielsen
+2026-03-02,LATAM,Brazil,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,28678,123748.83200000001,100.0,Kantar
+2026-03-02,LATAM,Caricam,Ajax,Home Care,Ajax Bathroom Power Cleaner 750ml,47519,293167.814,66.23993867659266,Kantar
+2026-03-02,LATAM,Caricam,Fabuloso,Home Care,Fabuloso Ocean Paradise Floor Cleaner 1L,42243,149416.856,33.760061323407335,Kantar
+2026-03-03,APAC,ANZ,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,36139,381884.737,100.0,Nielsen
+2026-03-03,APAC,Greater China,Colgate,Oral Care,Colgate Total Advanced 120g,19336,175093.022,100.0,Nielsen
+2026-03-03,LATAM,Andean,Protex,Personal Care,Protex Balance Intimate Wash 250ml,43735,110089.622,48.92896357654822,Kantar
+2026-03-03,LATAM,Andean,Protex,Personal Care,Protex Balance Intimate Wash 250ml,41696,114909.26200000002,51.07103642345178,Kantar
+2026-03-03,LATAM,Brazil,Colgate,Oral Care,Colgate Max Fresh 150g,43372,239188.27000000002,100.0,Kantar
+2026-03-03,LATAM,Caricam,Suavitel,Home Care,Suavitel Morning Sun Fabric Conditioner 1.5L,35368,314049.97000000003,77.02183576732821,Kantar
+2026-03-03,LATAM,Caricam,Protex,Personal Care,Protex Balance Intimate Wash 250ml,31603,93691.50600000001,22.978164232671784,Kantar
+2026-03-03,LATAM,Southern Cone,Fabuloso,Home Care,Fabuloso Lavender Multipurpose Cleaner 1.5L,35712,193618.088,38.8379485977302,Kantar
+2026-03-03,LATAM,Southern Cone,Colgate,Oral Care,Colgate Kids Cavity Protection 90g,35107,304910.014,61.1620514022698,Kantar
+2026-03-04,APAC,ASEAN,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,22801,104314.002,100.0,Nielsen
+2026-03-04,APAC,Greater China,Competitor,Oral Care,Oral-B Clinical Mouthwash 500ml,22436,98546.69499999999,100.0,Nielsen
+2026-03-04,APAC,India,Colgate,Oral Care,Colgate Kids Cavity Protection 90g,25198,201376.6755,100.0,Nielsen
+2026-03-05,APAC,ASEAN,Fabuloso,Home Care,Fabuloso Antibacterial Wipes 50ct,30911,352150.7925,62.43977684664418,Nielsen
+2026-03-05,APAC,ASEAN,Colgate,Oral Care,Colgate Plax Mouthwash 500ml,24446,211833.9145,37.560223153355835,Nielsen
+2026-03-06,APAC,ANZ,Competitor,Oral Care,Crest Pro-Health Advanced 110g,25682,202018.62850000002,47.959311278628306,Nielsen
+2026-03-06,APAC,ANZ,Competitor,Oral Care,Oral-B Glide Floss 50m,30833,134339.6405,31.89228975385565,Nielsen
+2026-03-06,APAC,ANZ,Fabuloso,Home Care,Fabuloso Lavender Multipurpose Cleaner 1.5L,14296,84870.942,20.148398967516048,Nielsen
+2026-03-06,APAC,ASEAN,Palmolive,Personal Care,Palmolive Aroma Therapy Shower Gel 400ml,35447,105526.46650000001,72.48874817157788,Nielsen
+2026-03-06,APAC,ASEAN,Competitor,Oral Care,Sensodyne Repair and Protect 100g,6609,40049.8735,27.511251828422118,Nielsen
+2026-03-06,APAC,Greater China,Competitor,Oral Care,Crest Cavity Protection 150g,19793,57952.85600000001,39.31824278559285,Nielsen
+2026-03-06,APAC,Greater China,Palmolive,Personal Care,Palmolive Antibacterial Bar Soap 3x90g,22541,89441.46250000001,60.68175721440714,Nielsen
+2026-03-06,APAC,India,Protex,Personal Care,Protex Balance Intimate Wash 250ml,24806,67919.08499999999,43.03649623251649,Nielsen
+2026-03-06,APAC,India,Competitor,Oral Care,Oral-B Glide Floss 50m,17825,89898.328,56.9635037674835,Nielsen
+2026-03-07,APAC,ANZ,Protex,Personal Care,Protex Deep Clean Soap 100g,12814,97104.488,100.0,Nielsen
+2026-03-07,APAC,ASEAN,Fabuloso,Home Care,Fabuloso Apple Scented Degreaser 1L,28448,230356.5745,100.0,Nielsen
+2026-03-07,APAC,Greater China,Competitor,Oral Care,Crest Pro-Health Advanced 110g,29979,223976.4995,41.610110054869246,Nielsen
+2026-03-07,APAC,Greater China,Competitor,Oral Care,Crest Pro-Health Advanced 110g,39131,314297.7305,58.389889945130754,Nielsen
+2026-03-08,APAC,Greater China,Fabuloso,Home Care,Fabuloso Lavender Multipurpose Cleaner 1.5L,18114,99570.2565,100.0,Nielsen
+2026-03-08,APAC,India,Suavitel,Home Care,Suavitel Morning Sun Fabric Conditioner 1.5L,26010,259350.6955,100.0,Nielsen
+2026-03-09,APAC,ANZ,Protex,Personal Care,Protex Herbal Bar Soap 100g,28612,123302.1725,21.199094785717776,Nielsen
+2026-03-09,APAC,ANZ,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,35156,208646.9125,35.8722444637775,Nielsen
+2026-03-09,APAC,ANZ,Colgate,Oral Care,Colgate Kids Cavity Protection 90g,27385,249689.7715,42.928660750504726,Nielsen
+2026-03-09,APAC,India,Colgate,Oral Care,Colgate Charcoal Deep Clean 120g,26119,85963.40350000001,25.630072617711246,Nielsen
+2026-03-09,APAC,India,Suavitel,Home Care,Suavitel Complete Vanilla Softener 3L,33197,249437.14250000002,74.36992738228876,Nielsen
+2026-03-10,APAC,ASEAN,Competitor,Oral Care,Crest 3D White Deluxe 125g,24975,277803.2595,100.0,Nielsen
+2026-03-10,APAC,Greater China,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,24919,282412.897,85.6758813300527,Nielsen
+2026-03-10,APAC,Greater China,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,18744,47216.507,14.324118669947298,Nielsen
+2026-03-10,APAC,India,Suavitel,Home Care,Suavitel Field Flowers Fabric Softener 2L,17188,170230.45,92.67437437994268,Nielsen
+2026-03-10,APAC,India,Competitor,Oral Care,Crest Gum Detoxify 100g,1424,13456.196,7.325625620057323,Nielsen
+2026-03-11,APAC,ANZ,Protex,Personal Care,Protex Fresh Liquid Hand Wash 300ml,45480,396979.16050000006,45.263169300238054,Nielsen
+2026-03-11,APAC,ANZ,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,31192,359334.0335,40.970909337312456,Nielsen
+2026-03-11,APAC,ANZ,Fabuloso,Home Care,Fabuloso Ocean Paradise Floor Cleaner 1L,39853,120733.5675,13.765921362449498,Nielsen
+2026-03-11,APAC,India,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,21149,61788.259000000005,40.40925810756065,Nielsen
+2026-03-11,APAC,India,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,26186,91117.936,59.59074189243935,Nielsen
+2026-03-12,APAC,ANZ,Ajax,Home Care,Ajax Fete des Fleurs Floor Cleaner 1L,9283,84549.062,100.0,Nielsen
+2026-03-12,APAC,ASEAN,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,17400,199641.494,44.28411106636349,Nielsen
+2026-03-12,APAC,ASEAN,Palmolive,Personal Care,Palmolive Milky Castor Oil Soap 150g,19161,157308.9375,34.89398080732471,Nielsen
+2026-03-12,APAC,ASEAN,Colgate,Oral Care,Colgate Optic White 100g,35325,93869.2625,20.8219081263118,Nielsen
+2026-03-12,APAC,Greater China,Competitor,Oral Care,Sensodyne Rapid Relief 90g,25984,183890.98,100.0,Nielsen
+2026-03-12,APAC,India,Ajax,Home Care,Ajax Fete des Fleurs Floor Cleaner 1L,25969,242715.40800000002,40.28783082474527,Nielsen
+2026-03-12,APAC,India,Colgate,Oral Care,Colgate Plax Mouthwash 500ml,35929,359737.99549999996,59.71216917525473,Nielsen
+2026-03-13,APAC,ANZ,Competitor,Oral Care,Oral-B Clinical Mouthwash 500ml,39965,167738.363,100.0,Nielsen
+2026-03-13,APAC,ASEAN,Ajax,Home Care,Ajax Bathroom Power Cleaner 750ml,27272,139267.4595,63.11565731901836,Nielsen
+2026-03-13,APAC,ASEAN,Palmolive,Personal Care,Palmolive Aroma Therapy Shower Gel 400ml,28143,81386.916,36.88434268098164,Nielsen
+2026-03-13,APAC,Greater China,Ajax,Home Care,Ajax Bleach Disinfectant 2L,15739,60228.102999999996,100.0,Nielsen
+2026-03-13,LATAM,Andean,Competitor,Oral Care,Crest Pro-Health Advanced 110g,51513,374853.27200000006,59.4111084759235,Kantar
+2026-03-13,LATAM,Andean,Competitor,Oral Care,Crest Pro-Health Advanced 110g,34617,256094.848,40.58889152407649,Kantar
+2026-03-13,LATAM,Caricam,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,31503,346045.12000000005,46.11428628022575,Kantar
+2026-03-13,LATAM,Caricam,Ajax,Home Care,Ajax Bathroom Power Cleaner 750ml,66898,404362.504,53.88571371977425,Kantar
+2026-03-13,LATAM,Mexico,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,39369,210175.69,100.0,Kantar
+2026-03-14,APAC,ANZ,Competitor,Oral Care,Oral-B Glide Floss 50m,19595,92150.474,100.0,Nielsen
+2026-03-14,APAC,ASEAN,Ajax,Home Care,Ajax Bleach Disinfectant 2L,25169,102569.1225,100.0,Nielsen
+2026-03-14,APAC,India,Palmolive,Personal Care,Palmolive Milky Castor Oil Soap 150g,16000,147371.9975,37.81956536603107,Nielsen
+2026-03-14,APAC,India,Fabuloso,Home Care,Fabuloso Antibacterial Wipes 50ct,22002,242299.317,62.18043463396894,Nielsen
+2026-03-14,LATAM,Andean,Suavitel,Home Care,Suavitel Morning Sun Fabric Conditioner 1.5L,53114,570434.458,100.0,Kantar
+2026-03-14,LATAM,Brazil,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,24490,79301.326,100.0,Kantar
+2026-03-14,LATAM,Mexico,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,45249,134873.576,36.59777460496332,Kantar
+2026-03-14,LATAM,Mexico,Fabuloso,Home Care,Fabuloso Citrus Energy Cleaner 2L,43414,141148.78,38.30054328955847,Kantar
+2026-03-14,LATAM,Mexico,Colgate,Oral Care,Colgate Optic White 100g,31294,92507.09000000001,25.10168210547822,Kantar
+2026-03-14,LATAM,Southern Cone,Competitor,Oral Care,Oral-B Glide Floss 50m,74164,309404.858,51.30530638870474,Kantar
+2026-03-14,LATAM,Southern Cone,Fabuloso,Home Care,Fabuloso Lavender Multipurpose Cleaner 1.5L,28668,192728.632,31.958132715020028,Kantar
+2026-03-14,LATAM,Southern Cone,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,33217,100932.508,16.736560896275236,Kantar
+2026-03-15,APAC,ANZ,Competitor,Oral Care,Sensodyne Daily Sensitivity 110g,38322,383606.704,100.0,Nielsen
+2026-03-15,APAC,Greater China,Competitor,Oral Care,Crest Gum Detoxify 100g,24189,227419.478,100.0,Nielsen
+2026-03-15,APAC,India,Palmolive,Personal Care,Palmolive Naturals Shampoo 350ml,23629,163464.24250000002,100.0,Nielsen
+2026-03-15,LATAM,Andean,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,17911,190576.154,22.319099416165642,Kantar
+2026-03-15,LATAM,Andean,Suavitel,Home Care,Suavitel Complete Vanilla Softener 3L,33905,231164.74,27.07258334939471,Kantar
+2026-03-15,LATAM,Andean,Colgate,Oral Care,Colgate Plax Mouthwash 500ml,40718,432129.37400000007,50.608317234439646,Kantar
+2026-03-15,LATAM,Brazil,Protex,Personal Care,Protex Balance Intimate Wash 250ml,51172,123901.524,100.0,Kantar
+2026-03-15,LATAM,Caricam,Protex,Personal Care,Protex Deep Clean Soap 100g,35166,267237.352,62.23278909827222,Kantar
+2026-03-15,LATAM,Caricam,Competitor,Oral Care,Oral-B Glide Floss 50m,38291,162178.32400000002,37.76721090172777,Kantar
+2026-03-15,LATAM,Mexico,Ajax,Home Care,Ajax Spray n Wipe Multipurpose 500ml,56580,490880.362,100.0,Kantar
+2026-03-16,APAC,ANZ,Colgate,Oral Care,Colgate Kids Cavity Protection 90g,39256,352896.73900000006,60.95237768056783,Nielsen
+2026-03-16,APAC,ANZ,Protex,Personal Care,Protex Deep Clean Soap 100g,27354,226074.5045,39.047622319432165,Nielsen
+2026-03-16,APAC,ASEAN,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,16144,101029.812,100.0,Nielsen
+2026-03-16,APAC,Greater China,Colgate,Oral Care,Colgate Sensitive Pro-Relief 110g,35979,161877.664,62.23249379886712,Nielsen
+2026-03-16,APAC,Greater China,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,23379,98239.9275,37.76750620113289,Nielsen
+2026-03-16,APAC,India,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,41898,122146.64150000001,42.908579642173365,Nielsen
+2026-03-16,APAC,India,Competitor,Oral Care,Oral-B CrossAction Toothbrush 2pk,32096,162520.5335,57.091420357826635,Nielsen
+2026-03-16,LATAM,Andean,Protex,Personal Care,Protex Ultra Body Wash 400ml,40631,456539.49000000005,83.53592137375264,Kantar
+2026-03-16,LATAM,Andean,Competitor,Oral Care,Crest Cavity Protection 150g,27874,89979.28000000001,16.464078626247368,Kantar
+2026-03-16,LATAM,Brazil,Colgate,Oral Care,Colgate Triple Action 160g,50262,483589.838,100.0,Kantar
+2026-03-16,LATAM,Caricam,Colgate,Oral Care,Colgate Total Advanced 120g,39948,350556.716,27.805068507592225,Kantar
+2026-03-16,LATAM,Caricam,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,50506,337522.832,26.771261363130012,Kantar
+2026-03-16,LATAM,Caricam,Suavitel,Home Care,Suavitel Field Flowers Fabric Softener 2L,56348,572685.9700000001,45.42367012927776,Kantar
+2026-03-17,APAC,ANZ,Competitor,Oral Care,Sensodyne Daily Sensitivity 110g,11833,114562.149,44.85067389966264,Nielsen
+2026-03-17,APAC,ANZ,Protex,Personal Care,Protex Herbal Bar Soap 100g,30668,140868.013,55.14932610033736,Nielsen
+2026-03-17,APAC,ASEAN,Colgate,Oral Care,Colgate Plax Mouthwash 500ml,27671,272304.42850000004,40.38695850944368,Nielsen
+2026-03-17,APAC,ASEAN,Colgate,Oral Care,Colgate Charcoal Deep Clean 120g,40257,124922.85650000001,18.52799181467108,Nielsen
+2026-03-17,APAC,ASEAN,Protex,Personal Care,Protex Ultra Body Wash 400ml,28520,277011.228,41.085049675885244,Nielsen
+2026-03-17,APAC,Greater China,Ajax,Home Care,Ajax Spray n Wipe Multipurpose 500ml,12935,118544.4715,46.522353143568004,Nielsen
+2026-03-17,APAC,Greater China,Protex,Personal Care,Protex Herbal Bar Soap 100g,31306,136267.38450000001,53.47764685643198,Nielsen
+2026-03-17,LATAM,Andean,Competitor,Oral Care,Crest Gum Detoxify 100g,14412,120631.768,100.0,Kantar
+2026-03-17,LATAM,Mexico,Protex,Personal Care,Protex Ultra Body Wash 400ml,38693,452371.81600000005,100.0,Kantar
+2026-03-17,LATAM,Southern Cone,Ajax,Home Care,Ajax Spray n Wipe Multipurpose 500ml,38818,326075.234,100.0,Kantar
+2026-03-18,APAC,ANZ,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,24231,63520.268500000006,100.0,Nielsen
+2026-03-18,APAC,ASEAN,Fabuloso,Home Care,Fabuloso Apple Scented Degreaser 1L,24465,194261.6975,100.0,Nielsen
+2026-03-18,LATAM,Brazil,Colgate,Oral Care,Colgate Total Advanced 120g,54742,503244.27800000005,100.0,Kantar
+2026-03-18,LATAM,Caricam,Colgate,Oral Care,Colgate Max Fresh 150g,35998,191517.588,31.059552167383668,Kantar
+2026-03-18,LATAM,Caricam,Ajax,Home Care,Ajax Bathroom Power Cleaner 750ml,37117,217390.936,35.25558768737399,Kantar
+2026-03-18,LATAM,Caricam,Competitor,Oral Care,Crest 3D White Deluxe 125g,21933,207705.608,33.68486014524235,Kantar
+2026-03-18,LATAM,Southern Cone,Ajax,Home Care,Ajax Fete des Fleurs Floor Cleaner 1L,52636,597828.02,53.0469066431973,Kantar
+2026-03-18,LATAM,Southern Cone,Competitor,Oral Care,Crest 3D White Deluxe 125g,49719,529151.964,46.95309335680268,Kantar
+2026-03-19,APAC,ASEAN,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,30192,84246.162,32.03050702412734,Nielsen
+2026-03-19,APAC,ASEAN,Palmolive,Personal Care,Palmolive Milky Castor Oil Soap 150g,22449,178772.347,67.96949297587265,Nielsen
+2026-03-19,APAC,India,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,16316,69557.6765,16.89649708745222,Nielsen
+2026-03-19,APAC,India,Suavitel,Home Care,Suavitel Complete Vanilla Softener 3L,33925,266875.26450000005,64.82759856616677,Nielsen
+2026-03-19,APAC,India,Suavitel,Home Care,Suavitel Complete Vanilla Softener 3L,9240,75236.2715,18.275904346381015,Nielsen
+2026-03-19,LATAM,Andean,Competitor,Oral Care,Sensodyne Daily Sensitivity 110g,44205,416934.858,100.0,Kantar
+2026-03-19,LATAM,Brazil,Colgate,Oral Care,Colgate Optic White 100g,38566,93806.138,100.0,Kantar
+2026-03-19,LATAM,Caricam,Colgate,Oral Care,Colgate Sensitive Pro-Relief 110g,22241,100680.31400000001,10.242650481707056,Kantar
+2026-03-19,LATAM,Caricam,Competitor,Oral Care,Crest 3D White Deluxe 125g,34158,361844.45,36.81202494159408,Kantar
+2026-03-19,LATAM,Caricam,Competitor,Oral Care,Crest 3D White Deluxe 125g,43736,520427.004,52.94532457669886,Kantar
+2026-03-20,APAC,ANZ,Protex,Personal Care,Protex Ultra Body Wash 400ml,31046,342809.311,37.38850083649318,Nielsen
+2026-03-20,APAC,ANZ,Palmolive,Personal Care,Palmolive Milky Castor Oil Soap 150g,24880,232732.864,25.383012074439986,Nielsen
+2026-03-20,APAC,ANZ,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,31165,341342.17000000004,37.22848708906684,Nielsen
+2026-03-20,APAC,Greater China,Protex,Personal Care,Protex Fresh Liquid Hand Wash 300ml,18582,150763.3335,14.287886678274662,Nielsen
+2026-03-20,APAC,Greater China,Fabuloso,Home Care,Fabuloso Antibacterial Wipes 50ct,45259,500831.422,47.46394522017619,Nielsen
+2026-03-20,APAC,Greater China,Palmolive,Personal Care,Palmolive Milky Castor Oil Soap 150g,20205,176331.7985,16.711017833420097,Nielsen
+2026-03-20,APAC,Greater China,Competitor,Oral Care,Crest Gum Detoxify 100g,26154,227256.3215,21.53715026812904,Nielsen
+2026-03-20,APAC,India,Colgate,Oral Care,Colgate Plax Mouthwash 500ml,23256,214269.51,100.0,Nielsen
+2026-03-20,LATAM,Andean,Competitor,Oral Care,Oral-B Clinical Mouthwash 500ml,24566,136987.47,100.0,Kantar
+2026-03-20,LATAM,Brazil,Protex,Personal Care,Protex Deep Clean Soap 100g,33407,285355.138,100.0,Kantar
+2026-03-20,LATAM,Caricam,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,21257,256308.30200000003,100.0,Kantar
+2026-03-20,LATAM,Mexico,Colgate,Oral Care,Colgate Total Advanced 120g,48643,418831.318,68.42314579061652,Kantar
+2026-03-20,LATAM,Mexico,Colgate,Oral Care,Colgate Optic White 100g,30293,85087.158,13.900419492372396,Kantar
+2026-03-20,LATAM,Mexico,Competitor,Oral Care,Crest Cavity Protection 150g,34790,108200.87800000001,17.676434717011087,Kantar
+2026-03-20,LATAM,Southern Cone,Ajax,Home Care,Ajax Fete des Fleurs Floor Cleaner 1L,39466,431591.472,100.0,Kantar
+2026-03-21,APAC,ANZ,Colgate,Oral Care,Colgate Kids Cavity Protection 90g,25561,217127.443,100.0,Nielsen
+2026-03-21,APAC,ASEAN,Competitor,Oral Care,Crest Gum Detoxify 100g,36226,345333.6705,55.112968123026306,Nielsen
+2026-03-21,APAC,ASEAN,Competitor,Oral Care,Crest Pro-Health Advanced 110g,38339,281258.731,44.8870318769737,Nielsen
+2026-03-21,APAC,Greater China,Suavitel,Home Care,Suavitel Complete Vanilla Softener 3L,19404,146502.1025,24.07404897333546,Nielsen
+2026-03-21,APAC,Greater China,Competitor,Oral Care,Crest 3D White Deluxe 125g,31450,349202.438,57.382907484349175,Nielsen
+2026-03-21,APAC,Greater China,Protex,Personal Care,Protex Herbal Bar Soap 100g,24004,112843.289,18.543043542315353,Nielsen
+2026-03-21,LATAM,Andean,Competitor,Oral Care,Sensodyne Rapid Relief 90g,35677,286681.596,64.69592237240242,Kantar
+2026-03-21,LATAM,Andean,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,38290,156439.98799999998,35.30407762759757,Kantar
+2026-03-21,LATAM,Brazil,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,47952,143174.782,100.0,Kantar
+2026-03-22,APAC,ANZ,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,19138,199813.34750000003,69.01662388186635,Nielsen
+2026-03-22,APAC,ANZ,Fabuloso,Home Care,Fabuloso Ocean Paradise Floor Cleaner 1L,29215,89701.46250000001,30.98337611813364,Nielsen
+2026-03-22,APAC,ASEAN,Competitor,Oral Care,Oral-B Glide Floss 50m,28101,131985.256,100.0,Nielsen
+2026-03-22,APAC,Greater China,Fabuloso,Home Care,Fabuloso Apple Scented Degreaser 1L,41819,322698.56450000004,82.79943696440304,Nielsen
+2026-03-22,APAC,Greater China,Colgate,Oral Care,Colgate Sensitive Pro-Relief 110g,15247,67036.6515,17.200563035596968,Nielsen
+2026-03-22,LATAM,Caricam,Colgate,Oral Care,Colgate Plax Mouthwash 500ml,42016,433173.23600000003,33.763034451116795,Kantar
+2026-03-22,LATAM,Caricam,Colgate,Oral Care,Colgate Total Advanced 120g,34784,306655.19800000003,23.901776827892572,Kantar
+2026-03-22,LATAM,Caricam,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,46501,543152.326,42.335188720990644,Kantar
+2026-03-22,LATAM,Mexico,Competitor,Oral Care,Sensodyne Whitening Plus 100g,26945,210404.99800000002,100.0,Kantar
+2026-03-22,LATAM,Southern Cone,Protex,Personal Care,Protex Deep Clean Soap 100g,42659,359841.18200000003,39.18709286991423,Kantar
+2026-03-22,LATAM,Southern Cone,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,14126,85752.538,9.338543886944127,Kantar
+2026-03-22,LATAM,Southern Cone,Colgate,Oral Care,Colgate Total Advanced 120g,54962,472670.83,51.47436324314164,Kantar
+2026-03-23,APAC,ANZ,Colgate,Oral Care,Colgate Max Fresh 150g,21845,117219.9275,27.06011570593599,Nielsen
+2026-03-23,APAC,ANZ,Competitor,Oral Care,Sensodyne Daily Sensitivity 110g,31325,315963.466,72.93988429406402,Nielsen
+2026-03-23,APAC,ASEAN,Competitor,Oral Care,Oral-B CrossAction Toothbrush 2pk,32579,180279.35249999998,35.70497174939922,Nielsen
+2026-03-23,APAC,ASEAN,Ajax,Home Care,Ajax Bathroom Power Cleaner 750ml,16432,96526.26750000002,19.117373156542996,Nielsen
+2026-03-23,APAC,ASEAN,Colgate,Oral Care,Colgate Kids Cavity Protection 90g,8344,73730.605,14.602610515761159,Nielsen
+2026-03-23,APAC,ASEAN,Ajax,Home Care,Ajax Bleach Disinfectant 2L,35822,154377.639,30.575044578296623,Nielsen
+2026-03-23,APAC,Greater China,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,23436,72122.635,15.17028198172258,Nielsen
+2026-03-23,APAC,Greater China,Suavitel,Home Care,Suavitel Morning Sun Fabric Conditioner 1.5L,27479,276067.45399999997,58.06805482295852,Nielsen
+2026-03-23,APAC,Greater China,Competitor,Oral Care,Crest Cavity Protection 150g,40795,127230.441,26.761663195318892,Nielsen
+2026-03-23,APAC,India,Protex,Personal Care,Protex Balance Intimate Wash 250ml,26396,63477.836500000005,24.717558874857158,Nielsen
+2026-03-23,APAC,India,Competitor,Oral Care,Oral-B Clinical Mouthwash 500ml,39019,193334.8885,75.28244112514284,Nielsen
+2026-03-23,LATAM,Brazil,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,47315,654535.638,100.0,Kantar
+2026-03-23,LATAM,Southern Cone,Fabuloso,Home Care,Fabuloso Antibacterial Wipes 50ct,42947,418280.586,100.0,Kantar
+2026-03-24,APAC,ANZ,Colgate,Oral Care,Colgate Charcoal Deep Clean 120g,19558,70318.3065,100.0,Nielsen
+2026-03-24,APAC,Greater China,Suavitel,Home Care,Suavitel Morning Sun Fabric Conditioner 1.5L,49758,494382.79800000007,100.0,Nielsen
+2026-03-24,APAC,India,Protex,Personal Care,Protex Ultra Body Wash 400ml,8703,86898.292,19.737534308793183,Nielsen
+2026-03-24,APAC,India,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,34455,150926.594,34.28052219005984,Nielsen
+2026-03-24,APAC,India,Fabuloso,Home Care,Fabuloso Lavender Multipurpose Cleaner 1.5L,23679,123989.1575,28.16212141516673,Nielsen
+2026-03-24,APAC,India,Fabuloso,Home Care,Fabuloso Ocean Paradise Floor Cleaner 1L,22719,78455.195,17.819822085980235,Nielsen
+2026-03-24,LATAM,Caricam,Palmolive,Personal Care,Palmolive Antibacterial Bar Soap 3x90g,53169,216514.87000000002,26.199453166751947,Kantar
+2026-03-24,LATAM,Caricam,Competitor,Oral Care,Oral-B Clinical Mouthwash 500ml,40162,204853.116,24.788318782470707,Kantar
+2026-03-24,LATAM,Caricam,Colgate,Oral Care,Colgate Plax Mouthwash 500ml,36401,405041.896,49.01222805077735,Kantar
+2026-03-24,LATAM,Mexico,Colgate,Oral Care,Colgate Plax Mouthwash 500ml,64169,582170.1120000001,49.18187013455389,Kantar
+2026-03-24,LATAM,Mexico,Protex,Personal Care,Protex Herbal Bar Soap 100g,54551,227677.064,19.234212755780415,Kantar
+2026-03-24,LATAM,Mexico,Competitor,Oral Care,Oral-B Clinical Mouthwash 500ml,67136,373861.598,31.583917109665688,Kantar
+2026-03-24,LATAM,Southern Cone,Competitor,Oral Care,Oral-B Glide Floss 50m,26553,111405.96200000001,64.55781704823221,Kantar
+2026-03-24,LATAM,Southern Cone,Colgate,Oral Care,Colgate Sensitive Pro-Relief 110g,11991,61161.772,35.4421829517678,Kantar
+2026-03-25,APAC,ANZ,Ajax,Home Care,Ajax Fete des Fleurs Floor Cleaner 1L,36616,333758.31450000004,64.53720407662749,Nielsen
+2026-03-25,APAC,ANZ,Colgate,Oral Care,Colgate Total Advanced 120g,19799,183398.137,35.46279592337252,Nielsen
+2026-03-25,APAC,ASEAN,Ajax,Home Care,Ajax Spray n Wipe Multipurpose 500ml,23364,206888.16199999998,69.73557446879367,Nielsen
+2026-03-25,APAC,ASEAN,Palmolive,Personal Care,Palmolive Aroma Therapy Shower Gel 400ml,31732,89787.04800000001,30.264425531206342,Nielsen
+2026-03-25,APAC,Greater China,Protex,Personal Care,Protex Ultra Body Wash 400ml,23544,216903.22550000003,100.0,Nielsen
+2026-03-25,APAC,India,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,19905,117280.4165,100.0,Nielsen
+2026-03-25,LATAM,Andean,Protex,Personal Care,Protex Deep Clean Soap 100g,22904,190556.97600000002,42.790733595040905,Kantar
+2026-03-25,LATAM,Andean,Competitor,Oral Care,Sensodyne Repair and Protect 100g,43111,254766.01800000004,57.209266404959095,Kantar
+2026-03-25,LATAM,Brazil,Colgate,Oral Care,Colgate Max Fresh 150g,40350,201665.7,17.23454850256261,Kantar
+2026-03-25,LATAM,Brazil,Palmolive,Personal Care,Palmolive Naturals Shampoo 350ml,46409,400420.13,34.22029701574152,Kantar
+2026-03-25,LATAM,Brazil,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,54235,568038.818,48.54515448169586,Kantar
+2026-03-25,LATAM,Mexico,Palmolive,Personal Care,Palmolive Milky Castor Oil Soap 150g,32220,328662.172,78.63899007243984,Kantar
+2026-03-25,LATAM,Mexico,Palmolive,Personal Care,Palmolive Aroma Therapy Shower Gel 400ml,35108,89275.76400000001,21.361009927560154,Kantar
+2026-03-25,LATAM,Southern Cone,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,48602,137457.422,100.0,Kantar
+2026-03-26,APAC,ASEAN,Competitor,Oral Care,Sensodyne Rapid Relief 90g,21872,166430.96600000001,30.005294949201584,Nielsen
+2026-03-26,APAC,ASEAN,Colgate,Oral Care,Colgate Optic White 100g,26199,65300.800500000005,11.772867913423456,Nielsen
+2026-03-26,APAC,ASEAN,Palmolive,Personal Care,Palmolive Antibacterial Bar Soap 3x90g,24159,96008.2305,17.30901011355922,Nielsen
+2026-03-26,APAC,ASEAN,Competitor,Oral Care,Sensodyne Rapid Relief 90g,30677,226931.991,40.91282702381574,Nielsen
+2026-03-26,APAC,Greater China,Ajax,Home Care,Ajax Bathroom Power Cleaner 750ml,24635,149767.3905,45.55318018954368,Nielsen
+2026-03-26,APAC,Greater China,Palmolive,Personal Care,Palmolive Aroma Therapy Shower Gel 400ml,24445,67429.6675,20.50937646368698,Nielsen
+2026-03-26,APAC,Greater China,Palmolive,Personal Care,Palmolive Naturals Shampoo 350ml,15709,111577.77149999999,33.93744334676934,Nielsen
+2026-03-26,APAC,India,Suavitel,Home Care,Suavitel Complete Vanilla Softener 3L,19917,136953.336,100.0,Nielsen
+2026-03-26,LATAM,Caricam,Ajax,Home Care,Ajax Bleach Disinfectant 2L,28548,112819.15600000002,100.0,Kantar
+2026-03-26,LATAM,Mexico,Suavitel,Home Care,Suavitel Morning Sun Fabric Conditioner 1.5L,47231,510473.1940000001,100.0,Kantar
+2026-03-26,LATAM,Southern Cone,Colgate,Oral Care,Colgate Sensitive Pro-Relief 110g,51198,245184.02599999998,100.0,Kantar
+2026-03-27,APAC,ASEAN,Fabuloso,Home Care,Fabuloso Citrus Energy Cleaner 2L,32394,119098.2975,100.0,Nielsen
+2026-03-27,APAC,Greater China,Ajax,Home Care,Ajax Bathroom Power Cleaner 750ml,29972,174616.364,14.755286846045115,Nielsen
+2026-03-27,APAC,Greater China,Protex,Personal Care,Protex Fresh Liquid Hand Wash 300ml,35674,262812.0495,22.207925352113666,Nielsen
+2026-03-27,APAC,Greater China,Competitor,Oral Care,Crest Gum Detoxify 100g,16030,150762.6575,12.739620767069432,Nielsen
+2026-03-27,APAC,Greater China,Fabuloso,Home Care,Fabuloso Antibacterial Wipes 50ct,37800,355344.5935,30.027033470263987,Nielsen
+2026-03-27,APAC,Greater China,Fabuloso,Home Care,Fabuloso Lavender Multipurpose Cleaner 1.5L,39142,239879.91950000002,20.270133564507802,Nielsen
+2026-03-27,APAC,India,Protex,Personal Care,Protex Fresh Liquid Hand Wash 300ml,27496,234000.42250000002,45.70129739274696,Nielsen
+2026-03-27,APAC,India,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,27370,74827.311,14.614098370316258,Nielsen
+2026-03-27,APAC,India,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,19195,203193.66600000003,39.684604236936785,Nielsen
+2026-03-27,LATAM,Brazil,Fabuloso,Home Care,Fabuloso Lavender Multipurpose Cleaner 1.5L,26280,147227.66,48.598543029295186,Kantar
+2026-03-27,LATAM,Brazil,Competitor,Oral Care,Sensodyne Repair and Protect 100g,28667,155718.994,51.401456970704814,Kantar
+2026-03-27,LATAM,Southern Cone,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,49834,613241.7320000001,100.0,Kantar
+2026-03-28,APAC,ANZ,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,29775,86099.1885,100.0,Nielsen
+2026-03-28,APAC,ASEAN,Competitor,Oral Care,Crest Pro-Health Advanced 110g,18974,143923.48750000002,57.08194634495677,Nielsen
+2026-03-28,APAC,ASEAN,Colgate,Oral Care,Colgate Sensitive Pro-Relief 110g,22554,108211.376,42.918053655043224,Nielsen
+2026-03-28,APAC,Greater China,Competitor,Oral Care,Sensodyne Whitening Plus 100g,24155,214461.91000000003,21.716311523372784,Nielsen
+2026-03-28,APAC,Greater China,Protex,Personal Care,Protex Deep Clean Soap 100g,27784,225971.889,22.88180655039869,Nielsen
+2026-03-28,APAC,Greater China,Fabuloso,Home Care,Fabuloso Citrus Energy Cleaner 2L,10356,36561.694,3.7022198334717316,Nielsen
+2026-03-28,APAC,Greater China,Protex,Personal Care,Protex Deep Clean Soap 100g,31461,218743.97350000002,22.149911247113298,Nielsen
+2026-03-28,APAC,Greater China,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,17424,81658.82400000001,8.268733877341061,Nielsen
+2026-03-28,APAC,Greater China,Colgate,Oral Care,Colgate Triple Action 160g,18558,210163.109,21.28101696830243,Nielsen
+2026-03-28,APAC,India,Fabuloso,Home Care,Fabuloso Lavender Multipurpose Cleaner 1.5L,31004,191404.0765,71.82214230163201,Nielsen
+2026-03-28,APAC,India,Fabuloso,Home Care,Fabuloso Ocean Paradise Floor Cleaner 1L,22055,75093.2325,28.177857698367976,Nielsen
+2026-03-28,LATAM,Andean,Colgate,Oral Care,Colgate Kids Cavity Protection 90g,31795,327236.09,65.50687379983204,Kantar
+2026-03-28,LATAM,Andean,Palmolive,Personal Care,Palmolive Antibacterial Bar Soap 3x90g,38115,172308.57,34.493126200167964,Kantar
+2026-03-28,LATAM,Brazil,Competitor,Oral Care,Oral-B CrossAction Toothbrush 2pk,60448,354458.51,33.78820780947386,Kantar
+2026-03-28,LATAM,Brazil,Colgate,Oral Care,Colgate Kids Cavity Protection 90g,34388,345420.342,32.92665846029634,Kantar
+2026-03-28,LATAM,Brazil,Palmolive,Personal Care,Palmolive Milky Castor Oil Soap 150g,36854,349180.96200000006,33.2851337302298,Kantar
+2026-03-28,LATAM,Mexico,Competitor,Oral Care,Sensodyne Daily Sensitivity 110g,44580,521689.31600000005,100.0,Kantar
+2026-03-29,APAC,ANZ,Competitor,Oral Care,Sensodyne Rapid Relief 90g,28859,212932.49250000002,48.88600447313758,Nielsen
+2026-03-29,APAC,ANZ,Colgate,Oral Care,Colgate Sensitive Pro-Relief 110g,22201,99760.167,22.903390238589125,Nielsen
+2026-03-29,APAC,ANZ,Competitor,Oral Care,Oral-B CrossAction Toothbrush 2pk,23223,122876.77350000001,28.210605288273293,Nielsen
+2026-03-29,APAC,Greater China,Competitor,Oral Care,Crest Pro-Health Advanced 110g,18427,133891.60199999998,100.0,Nielsen
+2026-03-29,APAC,India,Protex,Personal Care,Protex Herbal Bar Soap 100g,30150,142763.6015,37.831245558018004,Nielsen
+2026-03-29,APAC,India,Ajax,Home Care,Ajax Fete des Fleurs Floor Cleaner 1L,21544,234605.9495,62.16875444198199,Nielsen
+2026-03-29,LATAM,Andean,Competitor,Oral Care,Oral-B Clinical Mouthwash 500ml,53263,258590.17400000003,100.0,Kantar
+2026-03-29,LATAM,Brazil,Competitor,Oral Care,Crest Pro-Health Advanced 110g,39575,350874.76800000004,46.68168483705525,Kantar
+2026-03-29,LATAM,Brazil,Competitor,Oral Care,Crest 3D White Deluxe 125g,37007,400757.846,53.31831516294475,Kantar
+2026-03-29,LATAM,Caricam,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,25132,338323.242,100.0,Kantar
+2026-03-29,LATAM,Mexico,Protex,Personal Care,Protex Ultra Body Wash 400ml,36019,380013.476,66.96531668870493,Kantar
+2026-03-29,LATAM,Mexico,Colgate,Oral Care,Colgate Max Fresh 150g,36939,187464.578,33.03468331129507,Kantar
+2026-03-29,LATAM,Southern Cone,Palmolive,Personal Care,Palmolive Naturals Shampoo 350ml,36470,271307.62000000005,100.0,Kantar
+2026-03-30,APAC,ANZ,Ajax,Home Care,Ajax Spray n Wipe Multipurpose 500ml,37919,369678.49750000006,75.04949593551721,Nielsen
+2026-03-30,APAC,ANZ,Ajax,Home Care,Ajax Bleach Disinfectant 2L,28834,122901.09000000001,24.950504064482775,Nielsen
+2026-03-30,APAC,ASEAN,Competitor,Oral Care,Crest Pro-Health Advanced 110g,22759,166977.47300000003,100.0,Nielsen
+2026-03-30,APAC,Greater China,Competitor,Oral Care,Oral-B CrossAction Toothbrush 2pk,7390,38148.64950000001,100.0,Nielsen
+2026-03-30,APAC,India,Ajax,Home Care,Ajax Bathroom Power Cleaner 750ml,27500,147902.9565,100.0,Nielsen
+2026-03-30,LATAM,Andean,Ajax,Home Care,Ajax Bleach Disinfectant 2L,46770,203519.592,19.237105165423007,Kantar
+2026-03-30,LATAM,Andean,Colgate,Oral Care,Colgate Max Fresh 150g,40534,188856.146,17.851085028405922,Kantar
+2026-03-30,LATAM,Andean,Fabuloso,Home Care,Fabuloso Apple Scented Degreaser 1L,36110,306515.61600000004,28.97250865084485,Kantar
+2026-03-30,LATAM,Andean,Competitor,Oral Care,Sensodyne Rapid Relief 90g,39826,359061.96200000006,33.93930115532622,Kantar
+2026-03-30,LATAM,Brazil,Colgate,Oral Care,Colgate Optic White 100g,65350,169840.594,62.92590488757547,Kantar
+2026-03-30,LATAM,Brazil,Palmolive,Personal Care,Palmolive Antibacterial Bar Soap 3x90g,22686,100065.09000000001,37.07409511242453,Kantar
+2026-03-30,LATAM,Caricam,Ajax,Home Care,Ajax Fete des Fleurs Floor Cleaner 1L,33012,345207.304,29.33470623651938,Kantar
+2026-03-30,LATAM,Caricam,Competitor,Oral Care,Crest Pro-Health Advanced 110g,48340,424045.58600000007,36.03415267309268,Kantar
+2026-03-30,LATAM,Caricam,Colgate,Oral Care,Colgate Kids Cavity Protection 90g,46386,407535.11400000006,34.631141090387935,Kantar
+2026-03-30,LATAM,Mexico,Competitor,Oral Care,Oral-B Clinical Mouthwash 500ml,35074,191551.13400000002,100.0,Kantar
+2026-03-30,LATAM,Southern Cone,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,52294,214806.22000000003,100.0,Kantar
+2026-03-31,APAC,ANZ,Palmolive,Personal Care,Palmolive Milky Castor Oil Soap 150g,13039,121445.675,100.0,Nielsen
+2026-03-31,APAC,Greater China,Colgate,Oral Care,Colgate Total Advanced 120g,33057,273404.0465,84.8543305944505,Nielsen
+2026-03-31,APAC,Greater China,Fabuloso,Home Care,Fabuloso Lavender Multipurpose Cleaner 1.5L,9143,48799.95250000001,15.145669405549498,Nielsen
+2026-03-31,APAC,India,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,25920,163463.6835,100.0,Nielsen
+2026-03-31,LATAM,Brazil,Protex,Personal Care,Protex Herbal Bar Soap 100g,11221,50560.026000000005,100.0,Kantar
+2026-03-31,LATAM,Southern Cone,Competitor,Oral Care,Crest Pro-Health Advanced 110g,34300,254131.82200000004,65.12448024756361,Kantar
+2026-03-31,LATAM,Southern Cone,Protex,Personal Care,Protex Balance Intimate Wash 250ml,47942,136092.9,34.87551975243638,Kantar
+2026-04-01,LATAM,Andean,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,32410,91326.834,100.0,Kantar
+2026-04-01,LATAM,Caricam,Palmolive,Personal Care,Palmolive Antibacterial Bar Soap 3x90g,43418,175283.97,100.0,Kantar
+2026-04-01,LATAM,Mexico,Competitor,Oral Care,Crest Pro-Health Advanced 110g,48796,436674.868,100.0,Kantar
+2026-04-01,LATAM,Southern Cone,Colgate,Oral Care,Colgate Sensitive Pro-Relief 110g,32529,161020.86800000002,42.84104986090782,Kantar
+2026-04-01,LATAM,Southern Cone,Ajax,Home Care,Ajax Bathroom Power Cleaner 750ml,32046,214835.626,57.15895013909218,Kantar
+2026-04-02,LATAM,Andean,Palmolive,Personal Care,Palmolive Naturals Shampoo 350ml,30657,260454.884,100.0,Kantar
+2026-04-02,LATAM,Brazil,Ajax,Home Care,Ajax Bleach Disinfectant 2L,64349,287132.87000000005,100.0,Kantar
+2026-04-02,LATAM,Mexico,Fabuloso,Home Care,Fabuloso Lavender Multipurpose Cleaner 1.5L,18343,106063.32400000001,100.0,Kantar
+2026-04-02,LATAM,Southern Cone,Competitor,Oral Care,Sensodyne Whitening Plus 100g,34456,324272.26800000004,44.814801237319344,Kantar
+2026-04-02,LATAM,Southern Cone,Colgate,Oral Care,Colgate Total Advanced 120g,48107,399310.69800000003,55.18519876268066,Kantar
+2026-04-03,LATAM,Andean,Protex,Personal Care,Protex Fresh Liquid Hand Wash 300ml,48260,359411.108,100.0,Kantar
+2026-04-03,LATAM,Caricam,Competitor,Oral Care,Sensodyne Repair and Protect 100g,25876,147168.758,16.63213195753057,Kantar
+2026-04-03,LATAM,Caricam,Ajax,Home Care,Ajax Spray n Wipe Multipurpose 500ml,68299,589893.832,66.6662693093963,Kantar
+2026-04-03,LATAM,Caricam,Competitor,Oral Care,Oral-B CrossAction Toothbrush 2pk,30360,147783.432,16.701598733073126,Kantar
+2026-05-01,LATAM,Brazil,Ajax,Home Care,Ajax Bleach Disinfectant 2L,32513,125024.564,11.418509176305813,Kantar
+2026-05-01,LATAM,Brazil,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,52133,635897.306,58.076581044898866,Kantar
+2026-05-01,LATAM,Brazil,Competitor,Oral Care,Crest 3D White Deluxe 125g,27534,334007.092,30.50490977879531,Kantar
+2026-05-01,LATAM,Caricam,Palmolive,Personal Care,Palmolive Antibacterial Bar Soap 3x90g,51736,199494.844,100.0,Kantar
+2026-05-01,LATAM,Southern Cone,Palmolive,Personal Care,Palmolive Aroma Therapy Shower Gel 400ml,20245,59797.222,8.897901079277453,Kantar
+2026-05-01,LATAM,Southern Cone,Competitor,Oral Care,Sensodyne Daily Sensitivity 110g,27489,337730.92000000004,50.254781360468,Kantar
+2026-05-01,LATAM,Southern Cone,Competitor,Oral Care,Sensodyne Rapid Relief 90g,31508,274509.246,40.847317560254545,Kantar
+2026-05-02,LATAM,Andean,Palmolive,Personal Care,Palmolive Aroma Therapy Shower Gel 400ml,36892,93757.838,100.0,Kantar
+2026-05-02,LATAM,Brazil,Fabuloso,Home Care,Fabuloso Ocean Paradise Floor Cleaner 1L,27057,85393.04800000001,100.0,Kantar
+2026-05-02,LATAM,Mexico,Competitor,Oral Care,Sensodyne Rapid Relief 90g,28195,228693.128,26.248563525143805,Kantar
+2026-05-02,LATAM,Mexico,Protex,Personal Care,Protex Fresh Liquid Hand Wash 300ml,46664,400630.276,45.982882571276456,Kantar
+2026-05-02,LATAM,Mexico,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,34581,241936.19,27.76855390357974,Kantar
+2026-05-02,LATAM,Southern Cone,Competitor,Oral Care,Oral-B Clinical Mouthwash 500ml,46597,220705.438,100.0,Kantar
+2026-05-03,LATAM,Andean,Competitor,Oral Care,Crest 3D White Deluxe 125g,43540,434290.664,40.41431882235529,Kantar
+2026-05-03,LATAM,Andean,Competitor,Oral Care,Sensodyne Repair and Protect 100g,43916,238416.532,22.18661955111306,Kantar
+2026-05-03,LATAM,Andean,Protex,Personal Care,Protex Herbal Bar Soap 100g,47876,229782.146,21.38311890611812,Kantar
+2026-05-03,LATAM,Andean,Fabuloso,Home Care,Fabuloso Ocean Paradise Floor Cleaner 1L,53125,172106.684,16.015942720413523,Kantar
+2026-05-03,LATAM,Caricam,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,32752,339760.06200000003,54.02824269578874,Kantar
+2026-05-03,LATAM,Caricam,Competitor,Oral Care,Sensodyne Repair and Protect 100g,41204,289096.338,45.97175730421126,Kantar
+2026-05-03,LATAM,Southern Cone,Suavitel,Home Care,Suavitel Field Flowers Fabric Softener 2L,28298,254021.728,39.52873405081206,Kantar
+2026-05-03,LATAM,Southern Cone,Ajax,Home Care,Ajax Fete des Fleurs Floor Cleaner 1L,37517,388603.78,60.47126594918794,Kantar
+2026-06-01,LATAM,Andean,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,70505,875924.4480000001,100.0,Kantar
+2026-06-01,LATAM,Brazil,Competitor,Oral Care,Oral-B CrossAction Toothbrush 2pk,55892,331725.422,100.0,Kantar
+2026-06-01,LATAM,Caricam,Fabuloso,Home Care,Fabuloso Antibacterial Wipes 50ct,45344,478034.634,100.0,Kantar
+2026-06-02,LATAM,Andean,Ajax,Home Care,Ajax Bleach Disinfectant 2L,40159,181712.896,100.0,Kantar
+2026-06-02,LATAM,Brazil,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,24248,65735.45,35.891146749095704,Kantar
+2026-06-02,LATAM,Brazil,Competitor,Oral Care,Crest Cavity Protection 150g,35780,117416.82,64.10885325090429,Kantar
+2026-06-02,LATAM,Caricam,Competitor,Oral Care,Sensodyne Whitening Plus 100g,31736,238879.87400000004,19.095995602943248,Kantar
+2026-06-02,LATAM,Caricam,Colgate,Oral Care,Colgate Triple Action 160g,51012,511471.15,40.886871999238934,Kantar
+2026-06-02,LATAM,Caricam,Competitor,Oral Care,Sensodyne Daily Sensitivity 110g,47472,500591.20999999996,40.01713239781781,Kantar
+2026-06-02,LATAM,Southern Cone,Palmolive,Personal Care,Palmolive Naturals Shampoo 350ml,41621,331160.07200000004,100.0,Kantar
+2026-06-03,LATAM,Brazil,Protex,Personal Care,Protex Balance Intimate Wash 250ml,31374,71316.96800000001,100.0,Kantar
+2026-06-03,LATAM,Caricam,Suavitel,Home Care,Suavitel Morning Sun Fabric Conditioner 1.5L,18020,159387.32400000002,100.0,Kantar
+2026-06-03,LATAM,Mexico,Colgate,Oral Care,Colgate Plax Mouthwash 500ml,25533,246634.75,53.504158787340515,Kantar
+2026-06-03,LATAM,Mexico,Suavitel,Home Care,Suavitel Field Flowers Fabric Softener 2L,20659,214328.95,46.49584121265948,Kantar
+2026-06-03,LATAM,Southern Cone,Competitor,Oral Care,Crest 3D White Deluxe 125g,56626,682067.196,100.0,Kantar
+2026-07-01,LATAM,Andean,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,20768,134925.164,100.0,Kantar
+2026-07-01,LATAM,Caricam,Suavitel,Home Care,Suavitel Morning Sun Fabric Conditioner 1.5L,29383,266674.254,64.58894636684072,Kantar
+2026-07-01,LATAM,Caricam,Fabuloso,Home Care,Fabuloso Citrus Energy Cleaner 2L,44603,146204.836,35.411053633159284,Kantar
+2026-07-02,LATAM,Andean,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,31202,218125.67200000002,100.0,Kantar
+2026-07-02,LATAM,Brazil,Protex,Personal Care,Protex Deep Clean Soap 100g,34834,237695.68,33.63991548005145,Kantar
+2026-07-02,LATAM,Brazil,Protex,Personal Care,Protex Fresh Liquid Hand Wash 300ml,51589,468892.54000000004,66.36008451994856,Kantar
+2026-07-02,LATAM,Caricam,Palmolive,Personal Care,Palmolive Milky Castor Oil Soap 150g,36151,315978.86000000004,49.043134236301434,Kantar
+2026-07-02,LATAM,Caricam,Palmolive,Personal Care,Palmolive Naturals Hand Wash 250ml,47917,328308.79600000003,50.956865763698566,Kantar
+2026-07-02,LATAM,Mexico,Fabuloso,Home Care,Fabuloso Apple Scented Degreaser 1L,65321,476671.304,100.0,Kantar
+2026-07-03,LATAM,Andean,Competitor,Oral Care,Crest Gum Detoxify 100g,47248,442782.95800000004,100.0,Kantar
+2026-07-03,LATAM,Caricam,Competitor,Oral Care,Crest Pro-Health Advanced 110g,1500,10996.748,1.7983448470433983,Kantar
+2026-07-03,LATAM,Caricam,Palmolive,Personal Care,Palmolive Milky Castor Oil Soap 150g,50704,457184.754,74.76536213275995,Kantar
+2026-07-03,LATAM,Caricam,Palmolive,Personal Care,Palmolive Aroma Therapy Shower Gel 400ml,51782,143311.228,23.43629302019666,Kantar
+2026-08-01,LATAM,Andean,Competitor,Oral Care,Oral-B Clinical Mouthwash 500ml,21601,93479.55600000001,100.0,Kantar
+2026-08-01,LATAM,Caricam,Fabuloso,Home Care,Fabuloso Lavender Multipurpose Cleaner 1.5L,51316,311926.52200000006,52.72573272403503,Kantar
+2026-08-01,LATAM,Caricam,Palmolive,Personal Care,Palmolive Naturals Shampoo 350ml,36430,279675.54,47.27426727596497,Kantar
+2026-08-02,LATAM,Brazil,Palmolive,Personal Care,Palmolive Antibacterial Bar Soap 3x90g,58098,259040.51600000003,15.71555504824969,Kantar
+2026-08-02,LATAM,Brazil,Competitor,Oral Care,Sensodyne Repair and Protect 100g,41127,256454.608,15.558672332946152,Kantar
+2026-08-02,LATAM,Brazil,Colgate,Oral Care,Colgate Sensitive Pro-Relief 110g,58700,317627.59400000004,19.26993512609473,Kantar
+2026-08-02,LATAM,Brazil,Fabuloso,Home Care,Fabuloso Apple Scented Degreaser 1L,69590,623234.082,37.81056984775448,Kantar
+2026-08-02,LATAM,Brazil,Competitor,Oral Care,Oral-B Glide Floss 50m,35872,191949.70400000003,11.645267644954945,Kantar
+2026-08-02,LATAM,Caricam,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,52210,649085.224,60.00228274549371,Kantar
+2026-08-02,LATAM,Caricam,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,33110,113927.07400000001,10.531566971111307,Kantar
+2026-08-02,LATAM,Caricam,Ajax,Home Care,Ajax Fete des Fleurs Floor Cleaner 1L,32663,318755.25200000004,29.466150283394988,Kantar
+2026-08-02,LATAM,Mexico,Competitor,Oral Care,Crest Pro-Health Advanced 110g,35913,319197.14800000004,23.674468216814386,Kantar
+2026-08-02,LATAM,Mexico,Fabuloso,Home Care,Fabuloso Antibacterial Wipes 50ct,54649,657540.406,48.76898036419243,Kantar
+2026-08-02,LATAM,Mexico,Colgate,Oral Care,Colgate Kids Cavity Protection 90g,18901,164496.326,12.20049447832077,Kantar
+2026-08-02,LATAM,Mexico,Ajax,Home Care,Ajax Bathroom Power Cleaner 750ml,39366,207042.014,15.35605694067241,Kantar
+2026-08-02,LATAM,Southern Cone,Fabuloso,Home Care,Fabuloso Lavender Multipurpose Cleaner 1.5L,37435,187259.95400000003,100.0,Kantar
+2026-08-03,LATAM,Caricam,Palmolive,Personal Care,Palmolive Naturals Shampoo 350ml,37976,281857.078,100.0,Kantar
+2026-08-03,LATAM,Mexico,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,49250,239784.708,100.0,Kantar
+2026-09-01,LATAM,Brazil,Colgate,Oral Care,Colgate Max Fresh 150g,35471,178002.15800000002,19.049976068811205,Kantar
+2026-09-01,LATAM,Brazil,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,34209,439371.526,47.02199765250633,Kantar
+2026-09-01,LATAM,Brazil,Protex,Personal Care,Protex Ultra Body Wash 400ml,29931,317022.02,33.92802627868246,Kantar
+2026-09-01,LATAM,Southern Cone,Palmolive,Personal Care,Palmolive Naturals Shampoo 350ml,56980,456200.846,42.11958494673495,Kantar
+2026-09-01,LATAM,Southern Cone,Palmolive,Personal Care,Palmolive Naturals Shampoo 350ml,46123,326957.51,30.186955454304314,Kantar
+2026-09-01,LATAM,Southern Cone,Palmolive,Personal Care,Palmolive Milky Castor Oil Soap 150g,30852,299950.242,27.693459598960736,Kantar
+2026-09-02,LATAM,Caricam,Fabuloso,Home Care,Fabuloso Lavender Multipurpose Cleaner 1.5L,48512,286128.39,48.622262354785356,Kantar
+2026-09-02,LATAM,Caricam,Fabuloso,Home Care,Fabuloso Apple Scented Degreaser 1L,38368,302343.59,51.37773764521465,Kantar
+2026-09-02,LATAM,Southern Cone,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,30725,101494.47,100.0,Kantar
+2026-09-03,LATAM,Andean,Palmolive,Personal Care,Palmolive Naturals Shampoo 350ml,44300,325422.74,41.198233558382604,Kantar
+2026-09-03,LATAM,Andean,Protex,Personal Care,Protex Deep Clean Soap 100g,51516,464472.146,58.801766441617396,Kantar
+2026-09-03,LATAM,Brazil,Competitor,Oral Care,Crest Cavity Protection 150g,54453,188374.96000000002,100.0,Kantar
+2026-09-03,LATAM,Caricam,Palmolive,Personal Care,Palmolive Antibacterial Bar Soap 3x90g,12345,56558.588,100.0,Kantar
+2026-09-03,LATAM,Mexico,Competitor,Oral Care,Oral-B CrossAction Toothbrush 2pk,39038,203297.372,14.687705286905478,Kantar
+2026-09-03,LATAM,Mexico,Fabuloso,Home Care,Fabuloso Antibacterial Wipes 50ct,23421,254039.502,18.35369193364799,Kantar
+2026-09-03,LATAM,Mexico,Colgate,Oral Care,Colgate Charcoal Deep Clean 120g,56142,171423.55800000002,12.384905295956054,Kantar
+2026-09-03,LATAM,Mexico,Colgate,Oral Care,Colgate Kids Cavity Protection 90g,44894,369436.24,26.690805503489145,Kantar
+2026-09-03,LATAM,Mexico,Colgate,Oral Care,Colgate Plax Mouthwash 500ml,35036,385936.302,27.88289198000134,Kantar
+2026-09-03,LATAM,Southern Cone,Competitor,Oral Care,Crest 3D White Deluxe 125g,43858,469983.97400000005,100.0,Kantar
+2026-10-01,LATAM,Brazil,Fabuloso,Home Care,Fabuloso Ocean Paradise Floor Cleaner 1L,52881,191480.17200000002,29.893243934359013,Kantar
+2026-10-01,LATAM,Brazil,Palmolive,Personal Care,Palmolive Milky Castor Oil Soap 150g,39795,326475.814,50.96831199091686,Kantar
+2026-10-01,LATAM,Brazil,Protex,Personal Care,Protex Balance Intimate Wash 250ml,46101,122590.66200000001,19.138444074724127,Kantar
+2026-10-01,LATAM,Caricam,Colgate,Oral Care,Colgate Max Fresh 150g,35695,176560.328,100.0,Kantar
+2026-10-01,LATAM,Mexico,Competitor,Oral Care,Oral-B Clinical Mouthwash 500ml,26815,124667.83200000001,100.0,Kantar
+2026-10-01,LATAM,Southern Cone,Suavitel,Home Care,Suavitel Field Flowers Fabric Softener 2L,37820,416513.57000000007,100.0,Kantar
+2026-10-02,LATAM,Andean,Palmolive,Personal Care,Palmolive Aroma Therapy Shower Gel 400ml,25271,74042.82800000001,10.980786824773995,Kantar
+2026-10-02,LATAM,Andean,Ajax,Home Care,Ajax Fete des Fleurs Floor Cleaner 1L,31411,369568.186,54.80813709174404,Kantar
+2026-10-02,LATAM,Andean,Competitor,Oral Care,Oral-B Clinical Mouthwash 500ml,53708,230683.36200000002,34.21107608348198,Kantar
+2026-10-02,LATAM,Brazil,Fabuloso,Home Care,Fabuloso Ocean Paradise Floor Cleaner 1L,30985,99513.46600000001,14.904289457573993,Kantar
+2026-10-02,LATAM,Brazil,Colgate,Oral Care,Colgate Triple Action 160g,35840,388390.23,58.169820056450824,Kantar
+2026-10-02,LATAM,Brazil,Fabuloso,Home Care,Fabuloso Ocean Paradise Floor Cleaner 1L,59346,179779.7,26.925890485975184,Kantar
+2026-10-02,LATAM,Caricam,Colgate,Oral Care,Colgate Kids Cavity Protection 90g,44640,369021.84,48.33247011935441,Kantar
+2026-10-02,LATAM,Caricam,Suavitel,Home Care,Suavitel Complete Vanilla Softener 3L,51798,394485.25800000003,51.66752988064559,Kantar
+2026-10-02,LATAM,Mexico,Colgate,Oral Care,Colgate Charcoal Deep Clean 120g,40391,118407.296,38.33591086517492,Kantar
+2026-10-02,LATAM,Mexico,Palmolive,Personal Care,Palmolive Conditioner Smooth 350ml,61841,190460.534,61.66408913482508,Kantar
+2026-10-02,LATAM,Southern Cone,Colgate,Oral Care,Colgate Sensitive Pro-Relief 110g,37905,190997.456,48.506928227634305,Kantar
+2026-10-02,LATAM,Southern Cone,Colgate,Oral Care,Colgate Plax Mouthwash 500ml,22104,202755.48400000003,51.49307177236568,Kantar
+2026-10-03,LATAM,Brazil,Palmolive,Personal Care,Palmolive Men Body Wash 500ml,32626,131200.98400000003,14.204499585782793,Kantar
+2026-10-03,LATAM,Brazil,Competitor,Oral Care,Sensodyne Whitening Plus 100g,32828,303641.26200000005,32.873779211180036,Kantar
+2026-10-03,LATAM,Brazil,Ajax,Home Care,Ajax Bathroom Power Cleaner 750ml,72446,488815.664,52.921721203037166,Kantar
+2026-10-03,LATAM,Mexico,Ajax,Home Care,Ajax Fete des Fleurs Floor Cleaner 1L,38768,402476.348,73.88184418524986,Kantar
+2026-10-03,LATAM,Mexico,Fabuloso,Home Care,Fabuloso Ocean Paradise Floor Cleaner 1L,38289,142280.422,26.11815581475013,Kantar
+2026-10-03,LATAM,Southern Cone,Competitor,Oral Care,Sensodyne Rapid Relief 90g,27820,207725.576,100.0,Kantar
+2026-11-01,LATAM,Andean,Ajax,Home Care,Ajax Bathroom Power Cleaner 750ml,26243,146887.848,100.0,Kantar
+2026-11-01,LATAM,Caricam,Competitor,Oral Care,Sensodyne Whitening Plus 100g,33309,248298.932,21.401012381356857,Kantar
+2026-11-01,LATAM,Caricam,Suavitel,Home Care,Suavitel Baby Hypoallergenic Softener 1.3L,52767,642951.6200000001,55.416330104204604,Kantar
+2026-11-01,LATAM,Caricam,Colgate,Oral Care,Colgate Plax Mouthwash 500ml,25751,268969.944,23.182657514438525,Kantar
+2026-11-01,LATAM,Mexico,Protex,Personal Care,Protex Herbal Bar Soap 100g,30775,124500.21399999999,23.620195632482694,Kantar
+2026-11-01,LATAM,Mexico,Fabuloso,Home Care,Fabuloso Lavender Multipurpose Cleaner 1.5L,32514,186915.78000000003,35.46168435018189,Kantar
+2026-11-01,LATAM,Mexico,Competitor,Oral Care,Oral-B Clinical Mouthwash 500ml,46235,215676.228,40.918120017335404,Kantar
+2026-11-01,LATAM,Southern Cone,Fabuloso,Home Care,Fabuloso Ocean Paradise Floor Cleaner 1L,52820,171087.43200000003,100.0,Kantar
+2026-11-02,LATAM,Andean,Colgate,Oral Care,Colgate Charcoal Deep Clean 120g,49404,191500.64,60.08972373015023,Kantar
+2026-11-02,LATAM,Andean,Protex,Personal Care,Protex Herbal Bar Soap 100g,23523,127190.524,39.91027626984977,Kantar
+2026-11-02,LATAM,Brazil,Ajax,Home Care,Ajax Spray n Wipe Multipurpose 500ml,50400,443445.418,100.0,Kantar
+2026-11-02,LATAM,Southern Cone,Fabuloso,Home Care,Fabuloso Apple Scented Degreaser 1L,37274,363626.526,100.0,Kantar
+2026-11-03,LATAM,Andean,Competitor,Oral Care,Sensodyne Whitening Plus 100g,31780,262314.91000000003,100.0,Kantar
+2026-11-03,LATAM,Brazil,Competitor,Oral Care,Sensodyne Daily Sensitivity 110g,50475,506260.32800000004,74.55478586838497,Kantar
+2026-11-03,LATAM,Brazil,Protex,Personal Care,Protex Herbal Bar Soap 100g,31829,172784.38,25.445214131615025,Kantar
+2026-12-01,LATAM,Andean,Competitor,Oral Care,Crest Gum Detoxify 100g,29530,305560.716,57.87336759548873,Kantar
+2026-12-01,LATAM,Andean,Protex,Personal Care,Protex Fresh Liquid Hand Wash 300ml,25478,222420.85600000003,42.12663240451127,Kantar
+2026-12-01,LATAM,Mexico,Protex,Personal Care,Protex Fresh Liquid Hand Wash 300ml,38012,331623.852,100.0,Kantar
+2026-12-01,LATAM,Southern Cone,Colgate,Oral Care,Colgate Triple Action 160g,32639,358638.19,100.0,Kantar
+2026-12-02,LATAM,Southern Cone,Ajax,Home Care,Ajax Kitchen Degreaser 500ml,48919,643828.9980000001,60.313947894625976,Kantar
+2026-12-02,LATAM,Southern Cone,Protex,Personal Care,Protex Herbal Bar Soap 100g,47663,221295.38,20.730967477549765,Kantar
+2026-12-02,LATAM,Southern Cone,Competitor,Oral Care,Crest Cavity Protection 150g,58627,202338.49,18.955084627824256,Kantar
+2026-12-03,LATAM,Andean,Competitor,Oral Care,Sensodyne Whitening Plus 100g,48950,427852.338,61.837869481816554,Kantar
+2026-12-03,LATAM,Andean,Ajax,Home Care,Ajax Fete des Fleurs Floor Cleaner 1L,26658,264041.386,38.16213051818346,Kantar
+2026-12-03,LATAM,Brazil,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,58859,196214.068,100.0,Kantar
+2026-12-03,LATAM,Caricam,Competitor,Oral Care,Oral-B Glide Floss 50m,42480,204995.45400000003,71.04749579819259,Kantar
+2026-12-03,LATAM,Caricam,Competitor,Oral Care,Oral-B Pro 100 Electric Toothbrush,24147,83537.522,28.952504201807415,Kantar
+2026-12-03,LATAM,Mexico,Protex,Personal Care,Protex Fresh Liquid Hand Wash 300ml,39840,346324.74600000004,100.0,Kantar
+2026-12-03,LATAM,Southern Cone,Competitor,Oral Care,Crest Gum Detoxify 100g,35025,283828.188,100.0,Kantar
